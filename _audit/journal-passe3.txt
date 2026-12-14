@@ -1,0 +1,12 @@
+… fichiers
+  fait en 0 s
+… mesures
+  17/78
+  41/78
+  71/78
+  fait en 98 s
+… mesures:balayage
+  fait en 9 s
+
+Échecs : 0 · À regarder : 13 · Non lancé : 0
+Rapport : /home/claude/cablab-maquette/_audit/rapport/rapport.md (passe 20261214-191141-complet-cible-partiel)

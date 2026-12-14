@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Physician",
+  "name": "Dr Estelle Zuily",
+  "url": "https://cablab-maquette.vercel.app/",
+  "medicalSpecialty": "Nutrition",
+  "address": { "@type": "PostalAddress", "streetAddress": "11 bis avenue du Lauragais", "postalCode": "31450", "addressLocality": "Labastide-Beauvoir", "addressCountry": "FR" },
+  "isAccessibleForFree": false,
+  "description": { "fr": "Médecine fonctionnelle et nutritionnelle, santé environnementale, au cabinet de Labastide-Beauvoir près de Toulouse ou en visio." }
+}

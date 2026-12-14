@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Consultations · Dr Estelle Zuily</title>
+<meta name="description" content="Pour qui, comment : les motifs de consultation, le déroulé en quatre temps, les bilans de biologie fonctionnelle et le plan personnalisé.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://cablab-maquette.vercel.app/consultations">
+<style>:root{--fond:#ECF1EC;--texte:#16302B;--voile-fond:#16302B;--menu-fond:#16302B}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/tenor-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Tenor Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Plus Jakarta Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Tenor repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Jakarta repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#ECF1EC">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CabLab">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Consultations · Dr Estelle Zuily">
+<meta property="og:description" content="Pour qui, comment : les motifs de consultation, le déroulé en quatre temps, les bilans de biologie fonctionnelle et le plan personnalisé.">
+<meta property="og:url" content="https://cablab-maquette.vercel.app/consultations">
+<meta property="og:image" content="https://cablab-maquette.vercel.app/assets/partage/consultations-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les consultations du Dr Estelle Zuily">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Physician","name":"Dr Estelle Zuily","url":"https://cablab-maquette.vercel.app/","medicalSpecialty":"Nutrition","address":{"@type":"PostalAddress","streetAddress":"11 bis avenue du Lauragais","postalCode":"31450","addressLocality":"Labastide-Beauvoir","addressCountry":"FR"},"isAccessibleForFree":false,"description":"Médecine fonctionnelle et nutritionnelle, santé environnementale, au cabinet de Labastide-Beauvoir près de Toulouse ou en visio."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Consultations</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-cercles" viewBox="0 0 120 110" width="120" height="110" data-ouverture-objet aria-hidden="true">
+    <circle class="oc oc1" cx="42" cy="40" r="30" pathLength="1"/><circle class="oc oc2" cx="78" cy="40" r="30" pathLength="1"/><circle class="oc oc3" cx="60" cy="70" r="30" pathLength="1"/>
+  </svg>
+  <p class="ouverture-nom">CabLab</p>
+  <p class="ouverture-ligne">Le corps · le mode de vie · l&#39;environnement</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="CabLab" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><span>CabLab</span><small>Dr Estelle Zuily</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/consultations" data-libelle="Consultations" aria-current="page">Consultations</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/ressources" data-libelle="Ressources">Ressources</a></li><li><a href="/infos-pratiques" data-libelle="Infos pratiques">Infos pratiques</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton entete-rdv" href="https://www.doctolib.fr/nutritionniste/labastide-beauvoir/estelle-zuily?pid=practice-37828" target="_blank" rel="noopener">Rendez-vous<span class="visuellement-cache"> sur Doctolib (nouvel onglet)</span></a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/consultations" class="menu-lien" data-libelle="Consultations" aria-current="page">Consultations</a></li><li style="--i:2"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:3"><a href="/ressources" class="menu-lien" data-libelle="Ressources">Ressources</a></li><li style="--i:4"><a href="/infos-pratiques" class="menu-lien" data-libelle="Infos pratiques">Infos pratiques</a></li></ul>
+  <p class="menu-rdv"><a class="bouton" href="https://www.doctolib.fr/nutritionniste/labastide-beauvoir/estelle-zuily?pid=practice-37828" target="_blank" rel="noopener">Prendre rendez-vous<span class="visuellement-cache"> sur Doctolib (nouvel onglet)</span></a></p>
+  <p class="menu-adresse">Au cabinet de Labastide-Beauvoir,<br>ou en visio.</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="tete-scindee" id="debut">
+  <div class="tete-texte">
+    <p class="surtitre">Consultations</p>
+    <h1 class="tete-titre" data-anime="lignes">Deux consultations, puis un suivi qui s&#39;espace</h1>
+    <p class="masque-ecran-bas">Une première consultation pour tout entendre, une deuxième pour comprendre vos résultats et construire le plan. Ensuite, un suivi qui s&#39;éloigne à mesure que le plan devient le vôtre.</p>
+    <p class="tete-actions"><a class="bouton" href="https://www.doctolib.fr/nutritionniste/labastide-beauvoir/estelle-zuily?pid=practice-37828" target="_blank" rel="noopener" data-action-principale>Prendre rendez-vous<span class="visuellement-cache"> sur Doctolib (nouvel onglet)</span></a></p>
+    <p class="ouv-info" data-info-cle><span class="point-vert" aria-hidden="true"></span>Au cabinet ou en visio · 95 €</p>
+  </div>
+  <figure class="media tete-media" data-grok data-prioritaire data-fx="zoom" data-iris-centre style="--cadrage:62% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/consultations-ouverture-mobile-640.webp 640w, /assets/images/grok/consultations-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 50vw">
+    <img src="/assets/images/grok/consultations-ouverture-1280.webp" srcset="/assets/images/grok/consultations-ouverture-640.webp 640w, /assets/images/grok/consultations-ouverture-1280.webp 1280w, /assets/images/grok/consultations-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 50vw" alt="Carnet ouvert, stylo et verre d&#39;eau sur une table en chêne clair" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+</section>
+<section class="pourqui fond-sauge" id="pour-qui">
+  <div class="conteneur">
+    <div class="section-tete">
+      <h2 data-anime="lignes">Pour qui</h2>
+      <p data-anime>Les motifs de consultation les plus fréquents. Si le vôtre n&#39;y figure pas, la première consultation est faite pour en parler.</p>
+    </div>
+    <ul class="pourqui-grille">
+      <li class="pourqui-carte" id="motif-poids"><svg class="picto picto--courbe" viewBox="0 0 72 72" width="72" height="72" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-fx="trace"><path d="M6 52 C 16 14, 26 12, 34 40 S 52 58, 66 30"/><path d="M6 62 H66" opacity=".45"/></svg><h3>Équilibre nutritionnel et poids</h3><p>Diabète, stéatose hépatique, risques cardiovasculaires : la santé métabolique, au-delà du chiffre de la balance.</p></li><li class="pourqui-carte" id="motif-fatigue"><svg class="picto picto--soleil" viewBox="0 0 72 72" width="72" height="72" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-fx="trace"><circle cx="36" cy="40" r="12"/><path d="M36 14 V22 M36 58 V66 M10 40 H18 M54 40 H62 M18 22 L24 28 M48 52 L54 58 M18 58 L24 52 M48 28 L54 22"/></svg><h3>Fatigue et maladies chroniques</h3><p>Fatigue qui dure, colopathie fonctionnelle, migraine, endométriose, maladies inflammatoires, anxiété.</p></li><li class="pourqui-carte" id="motif-prevention"><svg class="picto picto--ages" viewBox="0 0 72 72" width="72" height="72" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-fx="trace"><circle cx="14" cy="48" r="6"/><circle cx="32" cy="42" r="11"/><circle cx="55" cy="36" r="15"/></svg><h3>Prévention, à tous les âges</h3><p>Enfance, post-partum, ménopause : les moments où le corps change de besoins.</p></li><li class="pourqui-carte" id="motif-neuro"><svg class="picto picto--constellation" viewBox="0 0 72 72" width="72" height="72" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-fx="trace"><path d="M10 50 L26 22 L44 34 L62 14 M26 22 L36 58 L60 50"/><circle cx="10" cy="50" r="3"/><circle cx="26" cy="22" r="3"/><circle cx="44" cy="34" r="3"/><circle cx="62" cy="14" r="3"/><circle cx="36" cy="58" r="3"/><circle cx="60" cy="50" r="3"/></svg><h3>Neuroatypie</h3><p>Haut potentiel, troubles dys, TDAH, autisme : l&#39;alimentation et le lien intestin-cerveau, chez l&#39;enfant comme chez l&#39;adulte.</p></li><li class="pourqui-carte" id="motif-ondes"><svg class="picto picto--ondes" viewBox="0 0 72 72" width="72" height="72" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-fx="trace"><g class="ondes-g" data-effet="ondes-apaisees"><path d="M4 36 C 12 14, 20 14, 28 36 S 44 58, 52 36 S 64 18, 68 30"/><path d="M4 50 C 12 34, 20 34, 28 50 S 44 66, 52 50 S 64 38, 68 46" opacity=".55"/></g></svg><h3>Électrosensibilité</h3><p>Un accompagnement proposé au cabinet depuis 2016, dans le cadre de la santé environnementale.</p></li>
+    </ul>
+  </div>
+</section>
+<section class="deroule" id="deroule">
+  <div class="conteneur">
+    <div class="section-tete">
+      <h2 data-anime="lignes">Comment ça se passe</h2>
+      <p data-anime>Le même chemin pour chacun, à un rythme qui vous est propre.</p>
+    </div>
+    <div class="etapes-cadre" data-visuel><span class="etapes-ligne" aria-hidden="true" data-effet="frise-deroule"></span>
+    <ol class="etapes">
+      <li class="etape"><span class="etape-num">1</span><p class="etape-quand">Le premier rendez-vous</p><h3>Première consultation</h3><p>Votre histoire de santé, vos symptômes, votre mode de vie, votre environnement et vos objectifs. Puis les examens de biologie fonctionnelle, choisis avec vous.</p></li><li class="etape"><span class="etape-num">2</span><p class="etape-quand">Environ 3 semaines après</p><h3>Deuxième consultation</h3><p>Vos résultats expliqués, et votre plan : alimentation anti-inflammatoire, supplémentation ciblée, activité physique, sommeil, gestion du stress.</p></li><li class="etape"><span class="etape-num">3</span><p class="etape-quand">2 mois plus tard</p><h3>Le bilan</h3><p>On regarde ensemble ce qui a bougé, et le plan s&#39;ajuste.</p></li><li class="etape"><span class="etape-num">4</span><p class="etape-quand">Puis tous les 4 à 6 mois</p><h3>Un suivi qui s&#39;espace</h3><p>Les consultations s&#39;éloignent à mesure que le plan devient le vôtre.</p></li><li class="etape"><span class="etape-num">5</span><p class="etape-quand">Ensuite, une fois par an</p><h3>Une consultation annuelle</h3><p>Si vous le souhaitez, un rendez-vous par an pour faire le point.</p></li>
+    </ol></div>
+  </div>
+</section>
+<section class="bilans-detail fond-blanc" id="bilans">
+  <div class="conteneur">
+    <div class="section-tete">
+      <h2 data-anime="lignes">Les bilans de biologie fonctionnelle</h2>
+      <p data-anime>Prescrits à la première consultation, selon vos besoins et vos souhaits. Leurs résultats sont expliqués à la deuxième.</p>
+    </div>
+    <ul class="familles">
+      <li class="famille tube--micro"><span class="famille-num">01</span><h3>Vitamines et oligoéléments</h3><p class="puces marqueurs" data-effet="marqueurs-tombent"><span>A</span><span>C</span><span>D</span><span>B9</span><span>B12</span><span>zinc</span><span>sélénium</span><span>iode</span></p></li><li class="famille tube--hormones"><span class="famille-num">02</span><h3>Hormones</h3><p class="puces marqueurs" data-effet="marqueurs-tombent"><span>insuline</span><span>cortisol</span><span>TSH</span><span>T3</span><span>T4</span><span>prégnénolone</span><span>DHEA</span></p></li><li class="famille tube--questionnaires"><span class="famille-num">03</span><h3>Questionnaires</h3><p class="puces marqueurs" data-effet="marqueurs-tombent"><span>alimentation</span><span>psychotraumatisme</span><span>dépression</span><span>neuroatypie</span></p></li><li class="famille tube--microbiote"><span class="famille-num">04</span><h3>Microbiote</h3><p class="puces marqueurs" data-effet="marqueurs-tombent"><span>perméabilité intestinale</span><span>intolérances</span><span>SIBO</span><span>acides gras à chaîne courte</span></p></li><li class="famille tube--genomique"><span class="famille-num">05</span><h3>Génomique</h3><p class="puces marqueurs" data-effet="marqueurs-tombent"><span>ApoE</span><span>MTHFR</span><span>DIO2</span><span>COMT</span></p></li>
+    </ul>
+  </div>
+</section>
+<section class="plan" id="plan">
+  <div class="conteneur plan-grille">
+    <div>
+      <h2 data-anime="lignes">Le plan personnalisé</h2>
+      <p data-anime>Construit à la deuxième consultation, à partir de vos résultats et de votre vie de tous les jours.</p>
+      <ol class="piliers" data-anime="cascade">
+        <li><h3>Alimentation anti-inflammatoire</h3><p>Une assiette construite à partir de vos résultats et de vos habitudes.</p></li><li><h3>Supplémentation ciblée</h3><p>Seulement ce que vos bilans justifient.</p></li><li><h3>Activité physique</h3><p>À votre mesure, dans votre semaine.</p></li><li><h3>Sommeil</h3><p>Le rythme et les conditions de la récupération.</p></li><li><h3>Stress et traumatismes</h3><p>Leur place dans la santé du corps, prise au sérieux.</p></li>
+      </ol>
+    </div>
+    <figure class="media plan-media" data-grok data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/plan-soin-1168.webp" srcset="/assets/images/grok/plan-soin-480.webp 480w, /assets/images/grok/plan-soin-640.webp 640w, /assets/images/grok/plan-soin-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 42vw" alt="Bol de légumes, baies et curcuma frais vu du dessus" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+</section>
+<section class="questions fond-sauge" id="questions">
+  <div class="conteneur questions-grille">
+    <h2 data-anime="lignes">Questions pratiques</h2>
+    <div class="faq">
+      <details class="faq-item"><summary>Faut-il un courrier de mon médecin traitant ?</summary><p>Ce n&#39;est pas obligatoire. Avec un courrier, la consultation entre dans le parcours de soins coordonnés : 35 € sont pris en charge par l&#39;Assurance Maladie. Sans courrier, le remboursement reste possible selon votre situation et votre mutuelle.</p></details><details class="faq-item"><summary>Peut-on consulter à distance ?</summary><p>Oui : les consultations se font au cabinet de Labastide-Beauvoir ou en visio, par Zoom.</p></details><details class="faq-item"><summary>Combien de temps entre les deux premières consultations ?</summary><p>Environ trois semaines : le temps de faire les examens prescrits et d&#39;avoir les résultats.</p></details><details class="faq-item"><summary>Les examens sont-ils obligatoires ?</summary><p>Ils sont choisis avec vous, selon vos besoins et vos souhaits.</p></details>
+    </div>
+  </div>
+</section>
+<section class="bande-fin" id="fin">
+  <div class="conteneur bande-grille">
+    <div>
+      <h2 data-anime="lignes">Prêt pour la première consultation ?</h2>
+      <p class="bande-prix" data-prix>95 €, au cabinet ou en visio.</p>
+    </div>
+    <p class="bande-actions"><a class="bouton" href="https://www.doctolib.fr/nutritionniste/labastide-beauvoir/estelle-zuily?pid=practice-37828" target="_blank" rel="noopener">Prendre rendez-vous<span class="visuellement-cache"> sur Doctolib (nouvel onglet)</span></a> <a href="/infos-pratiques#honoraires" class="lien-fleche" data-libelle="Infos pratiques">Honoraires et remboursement</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p class="pied-nom"><strong>CabLab</strong> · Dr Estelle Zuily</p>
+      <p>Médecine fonctionnelle et nutritionnelle · santé environnementale</p>
+      <p>11 bis avenue du Lauragais<br>31450 Labastide-Beauvoir<br>ou en visio</p>
+      <p><a class="bouton" href="https://www.doctolib.fr/nutritionniste/labastide-beauvoir/estelle-zuily?pid=practice-37828" target="_blank" rel="noopener">Prendre rendez-vous<span class="visuellement-cache"> sur Doctolib (nouvel onglet)</span></a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/consultations" data-libelle="Consultations" aria-current="page">Consultations</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/ressources" data-libelle="Ressources">Ressources</a></li><li><a href="/infos-pratiques" data-libelle="Infos pratiques">Infos pratiques</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Navigation</strong></p>
+      <ul>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+      <p class="pied-legal">Mentions légales : à compléter<br>Politique de confidentialité : à compléter</p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette de travail : le site actuel reste www.cablab.fr.</p><p>© CabLab</p></div>
+</footer>
+<div data-barre-fixe>
+  <a href="/infos-pratiques" class="bouton bouton--contour" data-libelle="Infos pratiques">Infos pratiques</a>
+  <a class="bouton" href="https://www.doctolib.fr/nutritionniste/labastide-beauvoir/estelle-zuily?pid=practice-37828" target="_blank" rel="noopener">Rendez-vous<span class="visuellement-cache"> sur Doctolib (nouvel onglet)</span></a>
+</div>
+</body>
+</html>

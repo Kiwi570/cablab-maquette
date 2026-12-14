@@ -1,0 +1,310 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "English version",
+    "rdv": "Prendre rendez-vous",
+    "rdvCourt": "Rendez-vous",
+    "nouvelOnglet": "sur Doctolib (nouvel onglet)",
+    "ouCabinet": "Au cabinet de Labastide-Beauvoir,<br>ou en visio.",
+    "infos": "Infos pratiques",
+    "metier": "Médecine fonctionnelle et nutritionnelle · santé environnementale",
+    "visio": "ou en visio",
+    "sommaire": "Sommaire",
+    "confort": "Navigation",
+    "retourHaut": "Retour en haut",
+    "mentions": "Mentions légales : à compléter",
+    "confidentialite": "Politique de confidentialité : à compléter",
+    "maquette": "Maquette de travail : le site actuel reste www.cablab.fr.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Le corps · le mode de vie · l'environnement",
+    "rdvLigne": "Au cabinet ou en visio, sur Doctolib"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Dr Estelle Zuily · médecine fonctionnelle et nutritionnelle près de Toulouse",
+      "description": "Médecine fonctionnelle et nutritionnelle, santé environnementale : consultations au cabinet de Labastide-Beauvoir, près de Toulouse, ou en visio.",
+      "nav": "Accueil",
+      "partageAlt": "CabLab, Dr Estelle Zuily : le corps, le mode de vie, l'environnement",
+      "accroche": "Le corps, le mode de vie, l'environnement"
+    },
+    "consultations": {
+      "titre": "Consultations · Dr Estelle Zuily",
+      "description": "Pour qui, comment : les motifs de consultation, le déroulé en quatre temps, les bilans de biologie fonctionnelle et le plan personnalisé.",
+      "nav": "Consultations",
+      "partageAlt": "Les consultations du Dr Estelle Zuily",
+      "accroche": "Deux consultations, puis un suivi qui s'espace"
+    },
+    "a-propos": {
+      "titre": "À propos · Dr Estelle Zuily, médecin et pharmacienne",
+      "description": "Médecin, pharmacienne, formatrice : le parcours, les diplômes et les travaux du Dr Estelle Zuily.",
+      "nav": "À propos",
+      "partageAlt": "Le parcours du Dr Estelle Zuily",
+      "accroche": "Médecin · pharmacienne · formatrice"
+    },
+    "ressources": {
+      "titre": "Ressources · articles, podcast et film",
+      "description": "Ballonnements, fatigue chronique, neuroatypie : articles, podcast et film pour comprendre l'approche fonctionnelle.",
+      "nav": "Ressources",
+      "partageAlt": "Articles, podcast et film du Dr Estelle Zuily",
+      "accroche": "Lire, écouter, regarder"
+    },
+    "infos-pratiques": {
+      "titre": "Infos pratiques · honoraires, accès et rendez-vous",
+      "description": "Le cabinet de Labastide-Beauvoir ou la visio, les honoraires et leur remboursement, l'accès et la prise de rendez-vous sur Doctolib.",
+      "nav": "Infos pratiques",
+      "partageAlt": "Infos pratiques du cabinet du Dr Estelle Zuily",
+      "accroche": "Honoraires, accès, rendez-vous"
+    },
+    "404": {
+      "titre": "Page introuvable · CabLab",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "sur": "Dr Estelle Zuily · médecin et pharmacienne",
+      "t1": "Le corps,",
+      "t2": "le mode de vie,",
+      "t3": "l'environnement",
+      "texte": "Médecine fonctionnelle et nutritionnelle, santé environnementale. Une approche globale de la santé, qui part de votre histoire et de votre biologie.",
+      "info": "Au cabinet de Labastide-Beauvoir, près de Toulouse · ou en visio",
+      "action": "Prendre rendez-vous",
+      "action2": "Voir comment ça se passe",
+      "corps": "corps",
+      "vie": "mode de vie",
+      "env": "environnement"
+    },
+    "motifs": {
+      "sur": "Pourquoi consulter",
+      "titre": "Ce qui amène au cabinet",
+      "texte": "Des symptômes qui durent, des examens standards rassurants, et pourtant rien ne change : c'est souvent là que commence la médecine fonctionnelle.",
+      "lien": "Tous les motifs de consultation"
+    },
+    "approche": {
+      "sur": "L'approche",
+      "titre": "Chercher ce qui se passe dessous",
+      "p1": "La médecine fonctionnelle et nutritionnelle regarde le fonctionnement du corps dans son ensemble : la digestion, l'inflammation, les hormones, les micronutriments, le sommeil, le stress.",
+      "p2": "La santé environnementale y ajoute ce qui nous entoure : ce que l'on mange, ce que l'on respire, ce à quoi l'on est exposé au quotidien.",
+      "p3": "Le tout, avec la formation d'une médecin qui est aussi docteure en pharmacie.",
+      "c1": "Le corps",
+      "c2": "Le mode de vie",
+      "c3": "L'environnement",
+      "alt": "Herbes aromatiques en pots sur un rebord de fenêtre"
+    },
+    "annee": {
+      "sur": "L'accompagnement",
+      "titre": "L'année qui vient",
+      "texte": "Faites défiler : le chemin part d'aujourd'hui.",
+      "note": "Dates indicatives, calculées à partir d'aujourd'hui : le rythme s'ajuste avec vous.",
+      "semaine": "semaine",
+      "action": "Prendre le premier rendez-vous",
+      "fin": "Au cabinet de Labastide-Beauvoir ou en visio.",
+      "hiver": "Hiver",
+      "printemps": "Printemps",
+      "ete": "Été",
+      "automne": "Automne",
+      "vers": "vers le",
+      "entre": "entre",
+      "et": "et"
+    },
+    "bilans": {
+      "sur": "La biologie fonctionnelle",
+      "titre": "Ce que regardent les bilans",
+      "texte": "Les examens sont choisis avec vous, selon vos besoins et vos souhaits, dès la première consultation. Ils se répartissent en cinq familles.",
+      "lien": "Le détail des bilans"
+    },
+    "honoraires": {
+      "sur": "Honoraires",
+      "titre": "95 €, et ce qui est remboursé",
+      "texte": "Depuis le 15 avril 2026. Avec un courrier de votre médecin traitant, la consultation entre dans le parcours de soins coordonnés.",
+      "anciens": "Patients suivis avant le 15 avril 2026 : 85 €.",
+      "acss": "Complémentaire santé solidaire : participation de 0 à 15 € selon les ressources.",
+      "difficultes": "En cas de difficultés financières, dites-le : une solution adaptée est recherchée avec vous.",
+      "lien": "Tous les détails pratiques"
+    },
+    "docteure": {
+      "sur": "La docteure",
+      "titre": "Médecin, pharmacienne, formatrice",
+      "texte": "Estelle Zuily a d'abord été pharmacienne, puis médecin. Elle a ajouté la micronutrition et la santé environnementale, et forme aujourd'hui des professionnels de santé.",
+      "lien": "Son parcours",
+      "an1": "docteure en pharmacie",
+      "an2": "docteure en médecine",
+      "an3": "DU micronutrition",
+      "an4": "électrosensibilité",
+      "an5": "formatrice DPC",
+      "depuis": "depuis",
+      "alt": "Portrait du Dr Estelle Zuily"
+    },
+    "ressources": {
+      "sur": "Ressources",
+      "titre": "Lire, écouter, regarder",
+      "lien": "Toutes les ressources",
+      "film": "Le film",
+      "filmTexte": "En 2018, le réalisateur Fabien Moine l'invite à participer à son documentaire sur le jeûne."
+    },
+    "fin": {
+      "titre": "Au cabinet, ou en visio",
+      "texte": "Le cabinet est à Labastide-Beauvoir, dans le Lauragais, près de Toulouse : accessible aux personnes à mobilité réduite, avec un parking gratuit. Les consultations se font aussi en visio.",
+      "action": "Prendre rendez-vous sur Doctolib",
+      "infos": "Infos pratiques",
+      "toulouse": "Toulouse",
+      "cabinet": "Labastide-Beauvoir"
+    }
+  },
+  "consultations": {
+    "tete": {
+      "titre": "Deux consultations, puis un suivi qui s'espace",
+      "texte": "Une première consultation pour tout entendre, une deuxième pour comprendre vos résultats et construire le plan. Ensuite, un suivi qui s'éloigne à mesure que le plan devient le vôtre.",
+      "info": "Au cabinet ou en visio · 95 €",
+      "alt": "Carnet ouvert, stylo et verre d'eau sur une table en chêne clair"
+    },
+    "motifs": {
+      "titre": "Pour qui",
+      "texte": "Les motifs de consultation les plus fréquents. Si le vôtre n'y figure pas, la première consultation est faite pour en parler."
+    },
+    "deroule": {
+      "titre": "Comment ça se passe",
+      "texte": "Le même chemin pour chacun, à un rythme qui vous est propre."
+    },
+    "bilans": {
+      "titre": "Les bilans de biologie fonctionnelle",
+      "texte": "Prescrits à la première consultation, selon vos besoins et vos souhaits. Leurs résultats sont expliqués à la deuxième."
+    },
+    "plan": {
+      "titre": "Le plan personnalisé",
+      "texte": "Construit à la deuxième consultation, à partir de vos résultats et de votre vie de tous les jours.",
+      "alt": "Bol de légumes, baies et curcuma frais vu du dessus"
+    },
+    "questions": {
+      "titre": "Questions pratiques",
+      "q1": "Faut-il un courrier de mon médecin traitant ?",
+      "r1": "Ce n'est pas obligatoire. Avec un courrier, la consultation entre dans le parcours de soins coordonnés : 35 € sont pris en charge par l'Assurance Maladie. Sans courrier, le remboursement reste possible selon votre situation et votre mutuelle.",
+      "q2": "Peut-on consulter à distance ?",
+      "r2": "Oui : les consultations se font au cabinet de Labastide-Beauvoir ou en visio, par Zoom.",
+      "q3": "Combien de temps entre les deux premières consultations ?",
+      "r3": "Environ trois semaines : le temps de faire les examens prescrits et d'avoir les résultats.",
+      "q4": "Les examens sont-ils obligatoires ?",
+      "r4": "Ils sont choisis avec vous, selon vos besoins et vos souhaits."
+    },
+    "fin": {
+      "titre": "Prêt pour la première consultation ?",
+      "texte": "95 €, au cabinet ou en visio.",
+      "infos": "Honoraires et remboursement"
+    }
+  },
+  "apropos": {
+    "tete": {
+      "sur": "À propos",
+      "titre": "Médecin, pharmacienne, formatrice",
+      "texte": "Estelle Zuily exerce depuis 2009, à Toulouse, à Saint-Orens-de-Gameville puis à Labastide-Beauvoir. Diplômée en nutrition, micronutrition et santé environnementale.",
+      "info": "Docteure en médecine · docteure en pharmacie",
+      "alt": "Portrait du Dr Estelle Zuily"
+    },
+    "diplomes": {
+      "titre": "De la biologie à la médecine",
+      "texte": "Les diplômes, de 1991 à 2025, dans l'ordre où ils ont été obtenus."
+    },
+    "labo": {
+      "titre": "La biologie, premier métier",
+      "texte": "Avant d'être médecin, Estelle Zuily a été pharmacienne : la lecture des bilans biologiques est au cœur de sa pratique.",
+      "alt": "Microscope ancien en laiton près d'un livre ouvert"
+    },
+    "formations": {
+      "titre": "Se former, puis former",
+      "p1": "De 2010 à 2026, des formations complémentaires en médecine fonctionnelle et nutritionnelle, notamment auprès de l'Institut européen de physionutrition et de phytothérapie et de la Société française de médecine environnementale.",
+      "p2": "Depuis 2019, elle conçoit et anime des formations continues pour les professionnels de santé (DPC), avec Dopamine, Health Event Formation Santé et Oreka Formation."
+    },
+    "travaux": {
+      "titre": "Travaux et publications"
+    },
+    "film": {
+      "titre": "Le jeûne à la croisée des chemins",
+      "texte": "Contactée en 2018 par le réalisateur Fabien Moine, elle participe à son documentaire sur le jeûne. Elle en garde le souvenir d'une belle expérience, intéressante et humaine.",
+      "action": "Voir le film"
+    },
+    "fin": {
+      "titre": "La rencontrer",
+      "texte": "Au cabinet de Labastide-Beauvoir ou en visio."
+    }
+  },
+  "ressources": {
+    "tete": {
+      "titre": "Lire, écouter, regarder",
+      "texte": "Deux articles, un podcast et un film, pour comprendre l'approche fonctionnelle avant de consulter.",
+      "info": "2 articles · 1 podcast · 1 film",
+      "alt": "Tasse de tisane, casque audio et carnets posés sur du lin"
+    },
+    "articles": {
+      "titre": "Articles",
+      "lire": "Lire le résumé",
+      "fermer": "Refermer",
+      "points": "Ce qui est abordé"
+    },
+    "podcast": {
+      "titre": "Podcast"
+    },
+    "film": {
+      "titre": "Film",
+      "texte": "Un documentaire de Fabien Moine sur le jeûne, auquel Estelle Zuily a participé. Disponible en vidéo à la demande.",
+      "action": "Voir le film"
+    },
+    "fin": {
+      "titre": "Une question sur votre situation ?",
+      "texte": "Les articles informent, ils ne remplacent pas une consultation."
+    }
+  },
+  "infos": {
+    "tete": {
+      "titre": "11 bis avenue du Lauragais",
+      "ville": "31450 Labastide-Beauvoir",
+      "texte": "Au cabinet, près de Toulouse, ou en visio. Rendez-vous sur Doctolib.",
+      "info": "Accès PMR · parking gratuit · visio par Zoom"
+    },
+    "lieux": {
+      "titre": "Deux façons de consulter",
+      "cabinet": "Au cabinet",
+      "cabinetTexte": "11 bis avenue du Lauragais, à Labastide-Beauvoir. Accessible aux personnes à mobilité réduite. Parking gratuit.",
+      "visio": "En visio",
+      "visioTexte": "Par Zoom, depuis chez vous : la même consultation, à distance."
+    },
+    "honoraires": {
+      "titre": "Honoraires",
+      "texte": "Depuis le 15 avril 2026.",
+      "acss": "Complémentaire santé solidaire (ACSS) : participation de 0 à 15 € selon vos ressources.",
+      "difficultes": "En cas de difficultés financières, prévenez le cabinet : une solution adaptée est recherchée avec vous."
+    },
+    "rdv": {
+      "titre": "Prendre rendez-vous",
+      "texte": "Les rendez-vous se prennent sur Doctolib, au cabinet ou en visio.",
+      "action": "Ouvrir Doctolib"
+    },
+    "question": {
+      "titre": "Une question pratique ?",
+      "texte": "Avant de prendre rendez-vous : l'accès, la visio, les honoraires. Pour une question sur votre santé, la consultation reste le bon endroit.",
+      "nom": "Votre nom",
+      "email": "Votre e-mail",
+      "sujet": "Sujet",
+      "sujetCabinet": "Venir au cabinet",
+      "sujetVisio": "Consulter en visio",
+      "sujetHonoraires": "Honoraires et remboursement",
+      "sujetAutre": "Autre question pratique",
+      "message": "Votre question",
+      "donnees": "Vos réponses servent seulement à vous répondre. <a href=\"#pied\">Politique de confidentialité : à compléter</a>.",
+      "envoyer": "Envoyer la question"
+    }
+  },
+  "introuvable": {
+    "titre": "Cette page ne figure pas au bilan",
+    "texte": "Elle n'existe pas ou plus. Le reste du site, lui, est bien là.",
+    "retour": "Revenir à l'accueil",
+    "alt": "Tube de verre vide posé sur du lin"
+  }
+}

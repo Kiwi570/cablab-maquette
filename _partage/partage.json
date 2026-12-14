@@ -1,0 +1,186 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "a-propos",
+      "langue": "fr",
+      "fichier": "assets/partage/a-propos-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/microscope-1168.webp",
+      "poids": 62173,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 515
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/cercle-assiette-1160.webp",
+      "poids": 117016,
+      "sujet": {
+        "x": 600,
+        "y": 20,
+        "l": 600,
+        "h": 591
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "consultations",
+      "langue": "fr",
+      "fichier": "assets/partage/consultations-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/consultations-ouverture-1280.webp",
+      "poids": 56116,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 560
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 202,
+          "l": 480,
+          "h": 258
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "infos-pratiques",
+      "langue": "fr",
+      "fichier": "assets/partage/infos-pratiques-fr.jpg",
+      "gabarit": "droite",
+      "image": "cabinet-1160.webp",
+      "poids": 83661,
+      "sujet": {
+        "x": 664,
+        "y": 62,
+        "l": 473,
+        "h": 454
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 56,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "ressources",
+      "langue": "fr",
+      "fichier": "assets/partage/ressources-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/ressources-ouverture-1280.webp",
+      "poids": 64470,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

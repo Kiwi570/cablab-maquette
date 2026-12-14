@@ -1,0 +1,16 @@
+{
+  "nom": "CabLab",
+  "sousNom": "Dr Estelle Zuily",
+  "adresse": "https://cablab-maquette.vercel.app",
+  "siteActuel": "www.cablab.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "consultations", "a-propos", "ressources", "infos-pratiques"],
+  "rdv": "https://www.doctolib.fr/nutritionniste/labastide-beauvoir/estelle-zuily?pid=practice-37828",
+  "couleurs": { "fond": "#ECF1EC", "texte": "#16302B", "voile": "#16302B", "theme": "#ECF1EC", "menu": "#16302B" },
+  "formeVoile": "iris",
+  "contact": { "adresse": "11 bis avenue du Lauragais<br>31450 Labastide-Beauvoir", "adresseLigne": "11 bis avenue du Lauragais, 31450 Labastide-Beauvoir" },
+  "polices": ["/assets/fonts/tenor-sans.woff2", "/assets/fonts/plus-jakarta-sans.woff2"],
+  "imagePartage": "grok/cercle-assiette-800.webp",
+  "curseur": false
+}

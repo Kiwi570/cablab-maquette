@@ -1,0 +1,233 @@
+{
+  "site": "https://www.cablab.fr/",
+  "date": "2026-12-14T14:50:56.920Z",
+  "pages": [
+    "https://www.cablab.fr/",
+    "https://www.cablab.fr/infos-pratiques",
+    "https://www.cablab.fr/%C3%A0-propos",
+    "https://www.cablab.fr/blog",
+    "https://www.cablab.fr/interventions-medias",
+    "https://www.cablab.fr/consultation-nutrition-medecine-fonctionnelle",
+    "https://www.cablab.fr/politique-de-confidentialit%C3%A9",
+    "https://www.cablab.fr/post/ballonnements-troubles-digestifs",
+    "https://www.cablab.fr/post/fatigue-chronique-causes-possibles-et-approche-en-m%C3%A9decine-fonctionnelle",
+    "https://www.cablab.fr/post/hypersensibilite-tdah-hpi"
+  ],
+  "images": [
+    {
+      "fichier": "logo.png",
+      "nom": "logo",
+      "origine": "https://static.wixstatic.com/media/939b86_e8722ed6bae143b992bd3b6cfeadc1f9~mv2.png",
+      "page": "https://www.cablab.fr/",
+      "pages": 10,
+      "emplacement": "img (entete)",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Dr Estelle Zuily | médecin nutritionniste Toulouse",
+        "fichier_origine": ""
+      },
+      "largeur": 1024,
+      "hauteur": 1024,
+      "poids": 397983,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "logo",
+      "marque": "principale"
+    },
+    {
+      "fichier": "dr-estelle-zuily-medecin.jpg",
+      "nom": "dr-estelle-zuily-medecin",
+      "origine": "https://static.wixstatic.com/media/ea26fd_c4f9315c30234255a810cf49a0e9d4da~mv2_d_5254_3503_s_4_2.jpg",
+      "page": "https://www.cablab.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Dr Estelle Zuily | médecin nutritionniste Toulouse",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1333,
+      "largeur_origine": 5254,
+      "hauteur_origine": 3503,
+      "poids": 495535,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "roches-blanches.jpg",
+      "nom": "roches-blanches",
+      "origine": "https://static.wixstatic.com/media/11062b_91fa8f28efe047c4b45354fd074cd2f8~mv2.jpg",
+      "page": "https://www.cablab.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Roches blanches",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Dr Estelle Zuily | médecin nutritionniste Toulouse",
+        "fichier_origine": ""
+      },
+      "largeur": 1600,
+      "hauteur": 2000,
+      "largeur_origine": 1848,
+      "hauteur_origine": 2310,
+      "poids": 209614,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "dr-estelle-zuily-medecin-2.jpg",
+      "nom": "dr-estelle-zuily-medecin-2",
+      "origine": "https://static.wixstatic.com/media/939b86_837e862c32d742978905bd6f7d660d03~mv2.jpg",
+      "page": "https://www.cablab.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Dr Estelle Zuily | médecin nutritionniste Toulouse",
+        "fichier_origine": ""
+      },
+      "largeur": 1847,
+      "hauteur": 1029,
+      "poids": 3484182,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "dr-estelle-zuily-medecin-3.jpg",
+      "nom": "dr-estelle-zuily-medecin-3",
+      "origine": "https://static.wixstatic.com/media/939b86_baa81aafe3134a9fa2c5cd95b29bc641~mv2.jpg",
+      "page": "https://www.cablab.fr/",
+      "pages": 1,
+      "emplacement": "fond",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Dr Estelle Zuily | médecin nutritionniste Toulouse",
+        "fichier_origine": ""
+      },
+      "largeur": 1841,
+      "hauteur": 806,
+      "poids": 2482688,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "dr-estelle-zuily-medecin-4.jpg",
+      "nom": "dr-estelle-zuily-medecin-4",
+      "origine": "https://static.wixstatic.com/media/939b86_bb89e63713d44fcd875f40d99ae00e76%7Emv2.jpg",
+      "page": "https://www.cablab.fr/",
+      "pages": 7,
+      "emplacement": "og (meta)",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Dr Estelle Zuily | médecin nutritionniste Toulouse",
+        "fichier_origine": ""
+      },
+      "largeur": 640,
+      "hauteur": 640,
+      "poids": 72385,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "cabinet.jpg",
+      "nom": "cabinet",
+      "origine": "https://static.wixstatic.com/media/939b86_d24fcafd3b244d9b92d161823bd7937c~mv2.jpg",
+      "page": "https://www.cablab.fr/infos-pratiques",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Le cabinet",
+        "page": "Tarifs et informations pratiques | Dr Estelle Zuily Toulouse",
+        "fichier_origine": ""
+      },
+      "largeur": 1561,
+      "hauteur": 1178,
+      "poids": 1665513,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "jeune-croisee-chemins-nutrition.jpg",
+      "nom": "jeune-croisee-chemins-nutrition",
+      "origine": "https://static.wixstatic.com/media/939b86_1a77b2e7b65b4a7dadd467d7d62a30c8~mv2.jpg",
+      "page": "https://www.cablab.fr/interventions-medias",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Le jeune à la croisée des chemins | Nutrition | Dr Estelle Zuily",
+        "fichier_origine": ""
+      },
+      "largeur": 649,
+      "hauteur": 944,
+      "poids": 423826,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "pipette-laboratoire-cours-utilisation.jpg",
+      "nom": "pipette-laboratoire-cours-utilisation",
+      "origine": "https://static.wixstatic.com/media/11062b_2929bc3b803e42c2b8f0429c8dbadab3~mv2.jpg",
+      "page": "https://www.cablab.fr/consultation-nutrition-medecine-fonctionnelle",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Pipette de laboratoire en cours d'utilisation",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Consultation médecine fonctionnelle Toulouse | Dr Estelle Zuily",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 5000,
+      "hauteur_origine": 3750,
+      "poids": 228745,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    }
+  ],
+  "ecartees": [
+    {
+      "url": "https://static.wixstatic.com/media/11062b_cca10bf52e0f46b38cd87cb801f15c0d~mv2_d_5254_3503_s_4_2.jpg",
+      "raison": "repetee sur 10/10 pages"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/939b86_5873ef80046349da9703f0d00cb6ff99~mv2.jpg",
+      "raison": "139 px de large"
+    }
+  ]
+}

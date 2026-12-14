@@ -1,0 +1,19 @@
+… mesures
+  16/234
+  42/234
+  72/234
+  97/234
+  123/234
+  148/234
+  171/234
+  201/234
+  229/234
+  fait en 278 s
+… mesures:balayage
+  fait en 46 s
+… ecran
+  fait en 13 s
+
+Échecs : 3 · À regarder : 33 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --complet --pages=/,/404 --seulement=fichiers,mesures
+Rapport : /home/claude/cablab-maquette/_audit/rapport/rapport.md (passe 20261214-163430-complet-partiel)

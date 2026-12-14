@@ -1,0 +1,212 @@
+[
+ {
+  "source": "recu/site/cablab-recu/logo.png",
+  "nom": "logo-site",
+  "role": "logo",
+  "alt": "CabLab, Dr Estelle Zuily"
+ },
+ {
+  "source": "recu/site/cablab-recu/cabinet.jpg",
+  "nom": "cabinet",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "largeurs": [
+   480,
+   800,
+   1160
+  ],
+  "beaute": 3,
+  "alt": "La façade du cabinet, 11 bis avenue du Lauragais à Labastide-Beauvoir",
+  "cadrage": [
+   50,
+   45
+  ]
+ },
+ {
+  "source": "recu/site/cablab-recu/jeune-croisee-chemins-nutrition.jpg",
+  "nom": "affiche-film",
+  "role": "vignette",
+  "ratio": "2:3",
+  "largeurs": [
+   320,
+   480,
+   640
+  ],
+  "beaute": 3,
+  "alt": "Affiche du film « Le jeûne à la croisée des chemins » de Fabien Moine"
+ },
+ {
+  "source": "recu/grok/cercle-eau.jpg",
+  "nom": "grok/cercle-eau",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1160
+  ],
+  "mobile": false,
+  "page": "accueil",
+  "emplacement": "Ouverture, cercle « corps »",
+  "priorite": "indispensable",
+  "alt": "Verre d'eau claire posé sur du lin, lumière du matin",
+  "consigne_scene": "A single clear glass of still water on a pale linen cloth, soft light passing through the water and drawing delicate caustic reflections on the linen, top three-quarter view, centred, nothing else, natural colours, soft and luminous",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/cercle-assiette.jpg",
+  "nom": "grok/cercle-assiette",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1160
+  ],
+  "mobile": false,
+  "page": "accueil",
+  "emplacement": "Ouverture, cercle « mode de vie »",
+  "priorite": "indispensable",
+  "alt": "Assiette de saison vue du dessus : lentilles, courge rôtie, jeunes pousses et graines",
+  "consigne_scene": "Top view of one handmade stoneware plate with green lentils, roasted squash slices, young salad leaves, pumpkin seeds and a few walnuts, simple and appetising, on a linen tablecloth, centred, generous margins, natural colours, soft and luminous",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/cercle-feuille.jpg",
+  "nom": "grok/cercle-feuille",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1160
+  ],
+  "mobile": false,
+  "page": "accueil",
+  "emplacement": "Ouverture, cercle « environnement »",
+  "priorite": "indispensable",
+  "alt": "Feuille verte couverte de rosée devant un ciel pâle",
+  "consigne_scene": "Macro photograph of a single fresh green leaf with tiny dew drops, backlit by a pale morning sky, centred, soft blurred background of pale green and white, natural colours, soft and luminous",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/approche.jpg",
+  "nom": "grok/approche",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1100
+  ],
+  "mobile": false,
+  "page": "accueil",
+  "emplacement": "Accueil, section « L'approche »",
+  "priorite": "indispensable",
+  "alt": "Rebord de fenêtre avec des herbes aromatiques en pots, lumière du matin",
+  "consigne_scene": "A kitchen windowsill with three small terracotta pots of fresh herbs (rosemary, thyme, basil) and a glass carafe of water, soft morning light through a sheer linen curtain, natural colours, soft and luminous",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/consultations-ouverture.jpg",
+  "source_mobile": "recu/grok/consultations-ouverture-mobile.jpg",
+  "nom": "grok/consultations-ouverture",
+  "role": "ouverture",
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "page": "consultations",
+  "emplacement": "Consultations, ouverture",
+  "priorite": "indispensable",
+  "alt": "Carnet ouvert aux pages blanches, stylo et verre d'eau sur une table de chêne clair",
+  "consigne_scene": "A notebook open on blank pages, a fountain pen laid across it, a glass of water and a small sprig of rosemary on a pale oak table, soft side daylight, calm and orderly, the objects grouped on the right two-thirds of the frame",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/plan-soin.jpg",
+  "nom": "grok/plan-soin",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "page": "consultations",
+  "emplacement": "Consultations, section « Le plan personnalisé »",
+  "priorite": "conseillée",
+  "alt": "Bol de légumes, baies et curcuma frais vu du dessus",
+  "consigne_scene": "Top view of a ceramic bowl filled with colourful anti-inflammatory food: steamed broccoli, blueberries, fresh turmeric root, sliced avocado, buckwheat and sesame, on linen, natural colours, soft and luminous",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/microscope.jpg",
+  "nom": "grok/microscope",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "page": "a-propos",
+  "emplacement": "À propos, section « La biologie, premier métier »",
+  "priorite": "indispensable",
+  "alt": "Microscope ancien en laiton près d'un livre ouvert, lumière du jour",
+  "consigne_scene": "A vintage brass laboratory microscope beside an open old book with blank pages and a few glass slides, on a pale oak table, soft side daylight, natural colours, soft and luminous",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/ressources-ouverture.jpg",
+  "source_mobile": "recu/grok/ressources-ouverture-mobile.jpg",
+  "nom": "grok/ressources-ouverture",
+  "role": "ouverture",
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "page": "ressources",
+  "emplacement": "Ressources, ouverture",
+  "priorite": "indispensable",
+  "alt": "Tasse de tisane, casque audio et carnets posés sur du lin",
+  "consigne_scene": "A cup of herbal tea, a pair of simple over-ear headphones and two closed notebooks with blank covers resting on a linen cloth on a pale oak table, soft morning side light, the objects grouped on the right two-thirds of the frame",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/article-digestion.jpg",
+  "nom": "grok/article-digestion",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "page": "ressources",
+  "emplacement": "Ressources, carte de l'article sur les ballonnements",
+  "priorite": "indispensable",
+  "alt": "Infusion de fenouil et de menthe dans une tasse en verre",
+  "consigne_scene": "A clear glass cup of fennel and fresh mint infusion with a few fennel seeds beside it, on linen, soft light, top three-quarter view, natural colours, soft and luminous",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/article-fatigue.jpg",
+  "nom": "grok/article-fatigue",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "page": "ressources",
+  "emplacement": "Ressources, carte de l'article sur la fatigue chronique",
+  "priorite": "indispensable",
+  "alt": "Oreiller de lin froissé dans la lumière douce du matin",
+  "consigne_scene": "A rumpled pale linen pillow and sheet in soft early morning light from a window, calm, intimate, nobody, natural colours, soft and luminous",
+  "beaute": 3
+ },
+ {
+  "source": "recu/grok/podcast.jpg",
+  "nom": "grok/podcast",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "page": "ressources",
+  "emplacement": "Ressources, carte du podcast",
+  "priorite": "indispensable",
+  "alt": "Casque audio posé sur une table en bois",
+  "consigne_scene": "A simple pair of over-ear headphones resting on a pale wooden table beside a small green plant, soft daylight, natural colours, soft and luminous",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/page-404.jpg",
+  "source_mobile": "recu/grok/page-404-mobile.jpg",
+  "nom": "grok/page-404",
+  "role": "404",
+  "mobile": "9:16",
+  "zone_texte": "haut",
+  "page": "404",
+  "emplacement": "Page 404, en tête",
+  "priorite": "indispensable",
+  "alt": "Tube de verre vide posé sur du lin",
+  "consigne_scene": "One single empty clear glass laboratory test tube lying on a pale linen cloth, much empty space above, soft daylight, minimal and slightly poetic",
+  "beaute": 4
+ }
+]

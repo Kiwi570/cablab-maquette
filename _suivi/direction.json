@@ -1,0 +1,13 @@
+{
+  "nom": "L'année qui vient",
+  "client": "cablab",
+  "ambiance": "calm, clear and reassuring",
+  "palette": "pale sea-green, sage, deep teal ink and a touch of terracotta",
+  "lumiere": "soft diffuse morning daylight from the side",
+  "matieres": "linen, stoneware, clear glass, pale oak, fresh leaves",
+  "saison": "an early winter morning",
+  "lieu": "a bright, simple country kitchen",
+  "sujet": "fresh seasonal food on linen",
+  "lieux_reels": ["Toulouse", "Labastide-Beauvoir", "Saint-Orens-de-Gameville", "Lauragais", "Dijon", "Châtenay-Malabry"],
+  "lieu_du_client": ["consulting room", "doctor's office", "medical office", "waiting room", "cabinet médical", "salle d'attente"]
+}

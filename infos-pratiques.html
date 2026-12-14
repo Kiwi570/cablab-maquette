@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Infos pratiques · honoraires, accès et rendez-vous</title>
+<meta name="description" content="Le cabinet de Labastide-Beauvoir ou la visio, les honoraires et leur remboursement, l&#39;accès et la prise de rendez-vous sur Doctolib.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://cablab-maquette.vercel.app/infos-pratiques">
+<style>:root{--fond:#ECF1EC;--texte:#16302B;--voile-fond:#16302B;--menu-fond:#16302B}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/tenor-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Tenor Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Plus Jakarta Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Tenor repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Jakarta repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#ECF1EC">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CabLab">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Infos pratiques · honoraires, accès et rendez-vous">
+<meta property="og:description" content="Le cabinet de Labastide-Beauvoir ou la visio, les honoraires et leur remboursement, l&#39;accès et la prise de rendez-vous sur Doctolib.">
+<meta property="og:url" content="https://cablab-maquette.vercel.app/infos-pratiques">
+<meta property="og:image" content="https://cablab-maquette.vercel.app/assets/partage/infos-pratiques-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Infos pratiques du cabinet du Dr Estelle Zuily">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Physician","name":"Dr Estelle Zuily","url":"https://cablab-maquette.vercel.app/","medicalSpecialty":"Nutrition","address":{"@type":"PostalAddress","streetAddress":"11 bis avenue du Lauragais","postalCode":"31450","addressLocality":"Labastide-Beauvoir","addressCountry":"FR"},"isAccessibleForFree":false,"description":"Médecine fonctionnelle et nutritionnelle, santé environnementale, au cabinet de Labastide-Beauvoir près de Toulouse ou en visio."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Infos pratiques</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-cercles" viewBox="0 0 120 110" width="120" height="110" data-ouverture-objet aria-hidden="true">
+    <circle class="oc oc1" cx="42" cy="40" r="30" pathLength="1"/><circle class="oc oc2" cx="78" cy="40" r="30" pathLength="1"/><circle class="oc oc3" cx="60" cy="70" r="30" pathLength="1"/>
+  </svg>
+  <p class="ouverture-nom">CabLab</p>
+  <p class="ouverture-ligne">Le corps · le mode de vie · l&#39;environnement</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="CabLab" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><span>CabLab</span><small>Dr Estelle Zuily</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/consultations" data-libelle="Consultations">Consultations</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/ressources" data-libelle="Ressources">Ressources</a></li><li><a href="/infos-pratiques" data-libelle="Infos pratiques" aria-current="page">Infos pratiques</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton entete-rdv" href="https://www.doctolib.fr/nutritionniste/labastide-beauvoir/estelle-zuily?pid=practice-37828" target="_blank" rel="noopener">Rendez-vous<span class="visuellement-cache"> sur Doctolib (nouvel onglet)</span></a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/consultations" class="menu-lien" data-libelle="Consultations">Consultations</a></li><li style="--i:2"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:3"><a href="/ressources" class="menu-lien" data-libelle="Ressources">Ressources</a></li><li style="--i:4"><a href="/infos-pratiques" class="menu-lien" data-libelle="Infos pratiques" aria-current="page">Infos pratiques</a></li></ul>
+  <p class="menu-rdv"><a class="bouton" href="https://www.doctolib.fr/nutritionniste/labastide-beauvoir/estelle-zuily?pid=practice-37828" target="_blank" rel="noopener">Prendre rendez-vous<span class="visuellement-cache"> sur Doctolib (nouvel onglet)</span></a></p>
+  <p class="menu-adresse">Au cabinet de Labastide-Beauvoir,<br>ou en visio.</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="tete-adresse fond-nuit" id="debut">
+  <div class="conteneur tete-adresse-grille">
+    <div>
+      <p class="surtitre">Infos pratiques</p>
+      <h1 class="tete-titre tete-titre--grand" data-anime="lignes">11 bis avenue du Lauragais</h1>
+      <p class="adresse-ville">31450 Labastide-Beauvoir</p>
+      <p class="masque-ecran-bas">Au cabinet, près de Toulouse, ou en visio. Rendez-vous sur Doctolib.</p>
+      <p class="tete-actions"><a class="bouton bouton--clair" href="https://www.doctolib.fr/nutritionniste/labastide-beauvoir/estelle-zuily?pid=practice-37828" target="_blank" rel="noopener" data-action-principale>Prendre rendez-vous<span class="visuellement-cache"> sur Doctolib (nouvel onglet)</span></a></p>
+      <p class="ouv-info" data-info-cle><span class="point-vert" aria-hidden="true"></span>Accès PMR · parking gratuit · visio par Zoom</p>
+    </div>
+    <div class="tete-carte" data-iris-centre data-visuel><svg class="carte" viewBox="0 0 600 440" role="img" aria-label="Labastide-Beauvoir, au sud-est de Toulouse" data-boucle-css>
+  <g class="carte-courbes" fill="none">
+    <path d="M0 330 C 120 300 220 320 330 296 S 520 260 600 276"/><path d="M0 370 C 140 344 250 362 360 340 S 520 310 600 320"/><path d="M0 410 C 160 390 270 402 380 384 S 520 360 600 366"/>
+    <path d="M20 250 C 120 230 200 246 280 232"/>
+  </g>
+  <path class="carte-route" data-effet="trait-toulouse" d="M150 120 C 220 150 250 200 300 220 S 390 260 430 300" pathLength="1"/>
+  <circle class="carte-ville" cx="150" cy="120" r="10"/>
+  <text class="carte-texte" x="130" y="88">Toulouse</text>
+  <g class="carte-cabinet"><circle class="carte-onde" cx="430" cy="300" r="14"/><circle class="carte-onde carte-onde--2" cx="430" cy="300" r="14"/><circle class="carte-point" cx="430" cy="300" r="12"/></g>
+  <text class="carte-texte carte-texte--cabinet" x="300" y="352">Labastide-Beauvoir</text>
+</svg></div>
+  </div>
+</section>
+<section class="lieux" id="lieux">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Deux façons de consulter</h2>
+    <div class="lieux-grille">
+      <article class="lieu">
+        <figure class="media lieu-media" data-anime="rideau" style="--cadrage:50% 45%">
+  <picture>
+    <img src="/assets/images/cabinet-1160.webp" srcset="/assets/images/cabinet-480.webp 480w, /assets/images/cabinet-800.webp 800w, /assets/images/cabinet-1160.webp 1160w" sizes="(max-width: 760px) 100vw, 46vw" alt="La façade du cabinet, 11 bis avenue du Lauragais à Labastide-Beauvoir" width="1160" height="870" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Au cabinet</h3>
+        <p>11 bis avenue du Lauragais, à Labastide-Beauvoir. Accessible aux personnes à mobilité réduite. Parking gratuit.</p>
+      </article>
+      <article class="lieu">
+        <div class="visio" aria-hidden="true" data-visuel data-boucle-css>
+          <span class="visio-ecran"><span class="visio-point" data-effet="visio-signal"></span><span class="visio-point visio-point--2" data-effet="visio-signal"></span></span><span class="visio-pied"></span>
+        </div>
+        <h3>En visio</h3>
+        <p>Par Zoom, depuis chez vous : la même consultation, à distance.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="hono-detail fond-sauge" id="honoraires">
+  <div class="conteneur">
+    <div class="section-tete">
+      <h2 data-anime="lignes">Honoraires</h2>
+      <p data-anime>Depuis le 15 avril 2026.</p>
+    </div>
+    <ul class="hono-lignes">
+      <li class="hono-ligne">
+        <div class="hono-tete"><h3>Dans le parcours de soins coordonnés</h3><p>avec un courrier de votre médecin traitant</p></div>
+        <p class="hono-total" data-prix>95 €</p>
+        <div class="hono-barre" aria-hidden="true"><span class="hono-part hono-part--0" style="--part:0.3684210526315789" data-effet="barres-honoraires"></span><span class="hono-part hono-part--1" style="--part:0.631578947368421" data-effet="barres-honoraires"></span></div>
+        <dl class="hono-parts"><div><dt data-prix>35 €</dt><dd>pris en charge par l&#39;Assurance Maladie, télétransmis par la carte Vitale</dd></div><div><dt data-prix>60 €</dt><dd>acte complémentaire de nutrition, hors nomenclature : une facture vous est remise pour votre mutuelle</dd></div></dl>
+      </li><li class="hono-ligne">
+        <div class="hono-tete"><h3>Hors parcours de soins</h3><p>sans courrier</p></div>
+        <p class="hono-total" data-prix>95 €</p>
+        <div class="hono-barre" aria-hidden="true"><span class="hono-part hono-part--0" style="--part:1" data-effet="barres-honoraires"></span></div>
+        <dl class="hono-parts"><div><dt data-prix>95 €</dt><dd>remboursement possible par l&#39;Assurance Maladie et, selon votre contrat, par votre mutuelle</dd></div></dl>
+      </li><li class="hono-ligne">
+        <div class="hono-tete"><h3>Patients suivis avant le 15 avril 2026</h3></div>
+        <p class="hono-total" data-prix>85 €</p>
+        <div class="hono-barre" aria-hidden="true"><span class="hono-part hono-part--2" style="--part:1" data-effet="barres-honoraires"></span></div>
+      </li>
+    </ul>
+    <p data-anime>Complémentaire santé solidaire (ACSS) : participation de 0 à 15 € selon vos ressources.</p>
+    <p data-anime>En cas de difficultés financières, prévenez le cabinet : une solution adaptée est recherchée avec vous.</p>
+  </div>
+</section>
+<section class="rdv-bande fond-nuit" id="rendez-vous">
+  <div class="conteneur bande-grille">
+    <div><h2 data-anime="lignes">Prendre rendez-vous</h2><p>Les rendez-vous se prennent sur Doctolib, au cabinet ou en visio.</p></div>
+    <p class="bande-actions"><a class="bouton bouton--clair" href="https://www.doctolib.fr/nutritionniste/labastide-beauvoir/estelle-zuily?pid=practice-37828" target="_blank" rel="noopener">Ouvrir Doctolib<span class="visuellement-cache"> sur Doctolib (nouvel onglet)</span></a></p>
+  </div>
+</section>
+<section class="question" id="question">
+  <div class="conteneur question-grille">
+    <div>
+      <h2 data-anime="lignes">Une question pratique ?</h2>
+      <p data-anime>Avant de prendre rendez-vous : l&#39;accès, la visio, les honoraires. Pour une question sur votre santé, la consultation reste le bon endroit.</p>
+    </div>
+    <form data-formulaire class="formulaire" action="#" novalidate>
+      <div class="champ"><label for="f-nom">Votre nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+      <div class="champ"><label for="f-email">Votre e-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="champ"><label for="f-sujet">Sujet</label>
+        <select id="f-sujet" name="sujet">
+          <option value="cabinet">Venir au cabinet</option>
+          <option value="visio">Consulter en visio</option>
+          <option value="honoraires">Honoraires et remboursement</option>
+          <option value="autre" selected>Autre question pratique</option>
+        </select></div>
+      <div class="champ"><label for="f-message">Votre question</label><textarea id="f-message" name="message" rows="4" required></textarea></div>
+      <p class="mention-donnees">Vos réponses servent seulement à vous répondre. <a href="#pied">Politique de confidentialité : à compléter</a>.</p>
+      <button type="submit" class="bouton">Envoyer la question</button>
+      <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p class="pied-nom"><strong>CabLab</strong> · Dr Estelle Zuily</p>
+      <p>Médecine fonctionnelle et nutritionnelle · santé environnementale</p>
+      <p>11 bis avenue du Lauragais<br>31450 Labastide-Beauvoir<br>ou en visio</p>
+      <p><a class="bouton" href="https://www.doctolib.fr/nutritionniste/labastide-beauvoir/estelle-zuily?pid=practice-37828" target="_blank" rel="noopener">Prendre rendez-vous<span class="visuellement-cache"> sur Doctolib (nouvel onglet)</span></a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/consultations" data-libelle="Consultations">Consultations</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/ressources" data-libelle="Ressources">Ressources</a></li><li><a href="/infos-pratiques" data-libelle="Infos pratiques" aria-current="page">Infos pratiques</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Navigation</strong></p>
+      <ul>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+      <p class="pied-legal">Mentions légales : à compléter<br>Politique de confidentialité : à compléter</p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette de travail : le site actuel reste www.cablab.fr.</p><p>© CabLab</p></div>
+</footer>
+<div data-barre-fixe>
+  <a href="/infos-pratiques" class="bouton bouton--contour" data-libelle="Infos pratiques" aria-current="page">Infos pratiques</a>
+  <a class="bouton" href="https://www.doctolib.fr/nutritionniste/labastide-beauvoir/estelle-zuily?pid=practice-37828" target="_blank" rel="noopener">Rendez-vous<span class="visuellement-cache"> sur Doctolib (nouvel onglet)</span></a>
+</div>
+</body>
+</html>

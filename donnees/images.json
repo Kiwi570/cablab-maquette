@@ -1,0 +1,1068 @@
+{
+  "logo-site": {
+    "nom": "logo-site",
+    "source": "recu/site/cablab-recu/logo.png",
+    "role": "logo",
+    "alt": "CabLab, Dr Estelle Zuily",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "ceedaca2485435b3",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-site-240.webp",
+      "logo-site-480.webp"
+    ],
+    "poids": {
+      "logo-site-240.webp": 5504,
+      "logo-site-480.webp": 13470
+    },
+    "media": "c.media({ nom: 'logo-site', alt: \"CabLab, Dr Estelle Zuily\", sizes: '240px' })"
+  },
+  "cabinet": {
+    "nom": "cabinet",
+    "source": "recu/site/cablab-recu/cabinet.jpg",
+    "role": "carte-service",
+    "alt": "La façade du cabinet, 11 bis avenue du Lauragais à Labastide-Beauvoir",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e9201d92dac493bc",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      800,
+      1160
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 22.2,
+      "y": 9.9,
+      "l": 56.3,
+      "h": 72
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.07,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1561,
+      "height": 1171,
+      "source": [
+        1561,
+        1178
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cabinet-480.webp",
+      "cabinet-800.webp",
+      "cabinet-1160.webp"
+    ],
+    "poids": {
+      "cabinet-480.webp": 26904,
+      "cabinet-800.webp": 60850,
+      "cabinet-1160.webp": 104880
+    },
+    "media": "c.media({ nom: 'cabinet', alt: \"La façade du cabinet, 11 bis avenue du Lauragais à Labastide-Beauvoir\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "affiche-film": {
+    "nom": "affiche-film",
+    "source": "recu/site/cablab-recu/jeune-croisee-chemins-nutrition.jpg",
+    "role": "vignette",
+    "alt": "Affiche du film « Le jeûne à la croisée des chemins » de Fabien Moine",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4c549ab39dee9431",
+    "ratio": "2:3",
+    "largeurs": [
+      320,
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "36% 50%",
+    "sujet": {
+      "x": 8.9,
+      "y": 28.9,
+      "l": 55.9,
+      "h": 43.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 629,
+      "height": 944,
+      "source": [
+        649,
+        944
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "649 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-film-320.webp",
+      "affiche-film-480.webp",
+      "affiche-film-640.webp"
+    ],
+    "poids": {
+      "affiche-film-320.webp": 27672,
+      "affiche-film-480.webp": 47766,
+      "affiche-film-640.webp": 65616
+    },
+    "media": "c.media({ nom: 'affiche-film', alt: \"Affiche du film « Le jeûne à la croisée des chemins » de Fabien Moine\", cadrage: '36% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "grok/cercle-eau": {
+    "nom": "grok/cercle-eau",
+    "source": "recu/grok/cercle-eau.jpg",
+    "role": "galerie",
+    "alt": "Verre d'eau claire posé sur du lin, lumière du matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "bac12ddd49987043",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1160
+    ],
+    "mobile": null,
+    "cadrage": "41% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.34,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1408,
+      "height": 1408,
+      "source": [
+        1408,
+        1408
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/cercle-eau-480.webp",
+      "grok/cercle-eau-800.webp",
+      "grok/cercle-eau-1160.webp"
+    ],
+    "poids": {
+      "grok/cercle-eau-480.webp": 27628,
+      "grok/cercle-eau-800.webp": 83294,
+      "grok/cercle-eau-1160.webp": 147410
+    },
+    "media": "c.media({ nom: 'grok/cercle-eau', alt: \"Verre d'eau claire posé sur du lin, lumière du matin\", cadrage: '41% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "grok/cercle-assiette": {
+    "nom": "grok/cercle-assiette",
+    "source": "recu/grok/cercle-assiette.jpg",
+    "role": "galerie",
+    "alt": "Assiette de saison vue du dessus : lentilles, courge rôtie, jeunes pousses et graines",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "0cf60fc53e6ad160",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1160
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 3.1,
+      "y": 3.1,
+      "l": 96.9,
+      "h": 93.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1408,
+      "height": 1408,
+      "source": [
+        1408,
+        1408
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/cercle-assiette-480.webp",
+      "grok/cercle-assiette-800.webp",
+      "grok/cercle-assiette-1160.webp"
+    ],
+    "poids": {
+      "grok/cercle-assiette-480.webp": 49570,
+      "grok/cercle-assiette-800.webp": 133632,
+      "grok/cercle-assiette-1160.webp": 273954
+    },
+    "media": "c.media({ nom: 'grok/cercle-assiette', alt: \"Assiette de saison vue du dessus : lentilles, courge rôtie, jeunes pousses et graines\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "grok/cercle-feuille": {
+    "nom": "grok/cercle-feuille",
+    "source": "recu/grok/cercle-feuille.jpg",
+    "role": "galerie",
+    "alt": "Feuille verte couverte de rosée devant un ciel pâle",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "4368b2d80a01642e",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1160
+    ],
+    "mobile": null,
+    "cadrage": "48% 45%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 93.8,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1408,
+      "height": 1408,
+      "source": [
+        1408,
+        1408
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/cercle-feuille-480.webp",
+      "grok/cercle-feuille-800.webp",
+      "grok/cercle-feuille-1160.webp"
+    ],
+    "poids": {
+      "grok/cercle-feuille-480.webp": 23074,
+      "grok/cercle-feuille-800.webp": 59754,
+      "grok/cercle-feuille-1160.webp": 109514
+    },
+    "media": "c.media({ nom: 'grok/cercle-feuille', alt: \"Feuille verte couverte de rosée devant un ciel pâle\", cadrage: '48% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "grok/approche": {
+    "nom": "grok/approche",
+    "source": "recu/grok/approche.jpg",
+    "role": "carte-service",
+    "alt": "Rebord de fenêtre avec des herbes aromatiques en pots, lumière du matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1a06894a2eaed673",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1100
+    ],
+    "mobile": null,
+    "cadrage": "39% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 179,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/approche-480.webp",
+      "grok/approche-800.webp",
+      "grok/approche-1100.webp"
+    ],
+    "poids": {
+      "grok/approche-480.webp": 28332,
+      "grok/approche-800.webp": 73152,
+      "grok/approche-1100.webp": 123910
+    },
+    "media": "c.media({ nom: 'grok/approche', alt: \"Rebord de fenêtre avec des herbes aromatiques en pots, lumière du matin\", cadrage: '39% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/consultations-ouverture": {
+    "nom": "grok/consultations-ouverture",
+    "source": "recu/grok/consultations-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Carnet ouvert aux pages blanches, stylo et verre d'eau sur une table de chêne clair",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "189bbf482cd17850",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "37% 64%"
+    },
+    "cadrage": "54% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/consultations-ouverture-640.webp",
+      "grok/consultations-ouverture-1280.webp",
+      "grok/consultations-ouverture-1920.webp",
+      "grok/consultations-ouverture-mobile-640.webp",
+      "grok/consultations-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/consultations-ouverture-640.webp": 17980,
+      "grok/consultations-ouverture-1280.webp": 56370,
+      "grok/consultations-ouverture-1920.webp": 94710,
+      "grok/consultations-ouverture-mobile-640.webp": 30218,
+      "grok/consultations-ouverture-mobile-1080.webp": 65730
+    },
+    "media": "c.media({ nom: 'grok/consultations-ouverture', alt: \"Carnet ouvert aux pages blanches, stylo et verre d'eau sur une table de chêne clair\", cadrage: '54% 43%', cadrageMobile: '37% 64%', sizes: '100vw', priorite: true })"
+  },
+  "grok/plan-soin": {
+    "nom": "grok/plan-soin",
+    "source": "recu/grok/plan-soin.jpg",
+    "role": "carte-service",
+    "alt": "Bol de légumes, baies et curcuma frais vu du dessus",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "50cf586d30acdc4c",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "55% 51%",
+    "sujet": {
+      "x": 6.3,
+      "y": 0,
+      "l": 75,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/plan-soin-480.webp",
+      "grok/plan-soin-640.webp",
+      "grok/plan-soin-1168.webp"
+    ],
+    "poids": {
+      "grok/plan-soin-480.webp": 27224,
+      "grok/plan-soin-640.webp": 46936,
+      "grok/plan-soin-1168.webp": 139518
+    },
+    "media": "c.media({ nom: 'grok/plan-soin', alt: \"Bol de légumes, baies et curcuma frais vu du dessus\", cadrage: '55% 51%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/microscope": {
+    "nom": "grok/microscope",
+    "source": "recu/grok/microscope.jpg",
+    "role": "carte-service",
+    "alt": "Microscope ancien en laiton près d'un livre ouvert, lumière du jour",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "18eab6215e7ce73e",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "41% 49%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 90.6,
+      "h": 81.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/microscope-480.webp",
+      "grok/microscope-640.webp",
+      "grok/microscope-1168.webp"
+    ],
+    "poids": {
+      "grok/microscope-480.webp": 17422,
+      "grok/microscope-640.webp": 27460,
+      "grok/microscope-1168.webp": 68280
+    },
+    "media": "c.media({ nom: 'grok/microscope', alt: \"Microscope ancien en laiton près d'un livre ouvert, lumière du jour\", cadrage: '41% 49%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/ressources-ouverture": {
+    "nom": "grok/ressources-ouverture",
+    "source": "recu/grok/ressources-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Tasse de tisane, casque audio et carnets posés sur du lin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "7acd467467f3092a",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "61% 59%"
+    },
+    "cadrage": "74% 49%",
+    "sujet": {
+      "x": 37.5,
+      "y": 0,
+      "l": 62.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.67,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/ressources-ouverture-640.webp",
+      "grok/ressources-ouverture-1280.webp",
+      "grok/ressources-ouverture-1920.webp",
+      "grok/ressources-ouverture-mobile-640.webp",
+      "grok/ressources-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/ressources-ouverture-640.webp": 23900,
+      "grok/ressources-ouverture-1280.webp": 78824,
+      "grok/ressources-ouverture-1920.webp": 134536,
+      "grok/ressources-ouverture-mobile-640.webp": 44010,
+      "grok/ressources-ouverture-mobile-1080.webp": 97062
+    },
+    "media": "c.media({ nom: 'grok/ressources-ouverture', alt: \"Tasse de tisane, casque audio et carnets posés sur du lin\", cadrage: '74% 49%', cadrageMobile: '61% 59%', sizes: '100vw', priorite: true })"
+  },
+  "grok/article-digestion": {
+    "nom": "grok/article-digestion",
+    "source": "recu/grok/article-digestion.jpg",
+    "role": "carte-service",
+    "alt": "Infusion de fenouil et de menthe dans une tasse en verre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "42bd266dce19531e",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "45% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 86.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/article-digestion-480.webp",
+      "grok/article-digestion-640.webp",
+      "grok/article-digestion-1168.webp"
+    ],
+    "poids": {
+      "grok/article-digestion-480.webp": 21506,
+      "grok/article-digestion-640.webp": 36788,
+      "grok/article-digestion-1168.webp": 105258
+    },
+    "media": "c.media({ nom: 'grok/article-digestion', alt: \"Infusion de fenouil et de menthe dans une tasse en verre\", cadrage: '45% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/article-fatigue": {
+    "nom": "grok/article-fatigue",
+    "source": "recu/grok/article-fatigue.jpg",
+    "role": "carte-service",
+    "alt": "Oreiller de lin froissé dans la lumière douce du matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 3,
+    "empreinte": "83755002249cde4a",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "56% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/article-fatigue-480.webp",
+      "grok/article-fatigue-640.webp",
+      "grok/article-fatigue-1168.webp"
+    ],
+    "poids": {
+      "grok/article-fatigue-480.webp": 20400,
+      "grok/article-fatigue-640.webp": 31642,
+      "grok/article-fatigue-1168.webp": 74220
+    },
+    "media": "c.media({ nom: 'grok/article-fatigue', alt: \"Oreiller de lin froissé dans la lumière douce du matin\", cadrage: '56% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/podcast": {
+    "nom": "grok/podcast",
+    "source": "recu/grok/podcast.jpg",
+    "role": "carte-service",
+    "alt": "Casque audio posé sur une table en bois",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "8c54c1929a5cb229",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "66% 59%",
+    "sujet": {
+      "x": 12.5,
+      "y": 22.7,
+      "l": 87.5,
+      "h": 63.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/podcast-480.webp",
+      "grok/podcast-640.webp",
+      "grok/podcast-1168.webp"
+    ],
+    "poids": {
+      "grok/podcast-480.webp": 17528,
+      "grok/podcast-640.webp": 27500,
+      "grok/podcast-1168.webp": 65614
+    },
+    "media": "c.media({ nom: 'grok/podcast', alt: \"Casque audio posé sur une table en bois\", cadrage: '66% 59%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "404",
+    "alt": "Tube de verre vide posé sur du lin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "2a6dc9c0e8acac24",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "48% 64%"
+    },
+    "cadrage": "46% 61%",
+    "sujet": {
+      "x": 3.1,
+      "y": 5.6,
+      "l": 96.9,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1600.webp",
+      "grok/page-404-mobile-640.webp",
+      "grok/page-404-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 19076,
+      "grok/page-404-1280.webp": 56396,
+      "grok/page-404-1600.webp": 75594,
+      "grok/page-404-mobile-640.webp": 43952,
+      "grok/page-404-mobile-1080.webp": 92410
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Tube de verre vide posé sur du lin\", cadrage: '46% 61%', cadrageMobile: '48% 64%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}

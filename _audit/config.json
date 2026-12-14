@@ -1,0 +1,6 @@
+{
+  "pagesTypes": ["/", "/consultations", "/a-propos", "/infos-pratiques"],
+  "effets": ["annee-qui-vient", "cercles-respirent", "cercles-se-rejoignent", "ondes-apaisees", "tubes-se-remplissent", "honoraires-se-partagent", "frise-annees", "trait-toulouse"],
+  "siteActuel": "www.cablab.fr",
+  "lieuxReels": ["Toulouse", "Labastide-Beauvoir", "Saint-Orens-de-Gameville", "Lauragais", "Dijon", "Châtenay-Malabry"]
+}

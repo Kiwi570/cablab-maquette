@@ -1,0 +1,213 @@
+{
+  "client": "cablab",
+  "activite": "santé",
+  "direction": "L'année qui vient",
+  "date": "2026-12-14T14:53:11.740Z",
+  "images": [
+    {
+      "nom": "grok/cercle-eau",
+      "fichier": "cercle-eau.jpg",
+      "page": "accueil",
+      "emplacement": "Ouverture, cercle « corps »",
+      "role": "galerie",
+      "format": "1:1",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A single clear glass of still water on a pale linen cloth, soft light passing through the water and drawing delicate caustic reflections on the linen, top three-quarter view, centred, nothing else, natural colours, soft and luminous. Square composition, aspect ratio 1:1, subject centered, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, calm, clear and reassuring mood, palette of pale sea-green, sage, deep teal ink and a touch of terracotta, soft diffuse morning daylight from the side, tactile linen, stoneware, clear glass, pale oak, fresh leaves, set in a bright, simple country kitchen on an early winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/cercle-assiette",
+      "fichier": "cercle-assiette.jpg",
+      "page": "accueil",
+      "emplacement": "Ouverture, cercle « mode de vie »",
+      "role": "galerie",
+      "format": "1:1",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Top view of one handmade stoneware plate with green lentils, roasted squash slices, young salad leaves, pumpkin seeds and a few walnuts, simple and appetising, on a linen tablecloth, centred, generous margins, natural colours, soft and luminous. Square composition, aspect ratio 1:1, subject centered, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, calm, clear and reassuring mood, palette of pale sea-green, sage, deep teal ink and a touch of terracotta, soft diffuse morning daylight from the side, tactile linen, stoneware, clear glass, pale oak, fresh leaves, set in a bright, simple country kitchen on an early winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/cercle-feuille",
+      "fichier": "cercle-feuille.jpg",
+      "page": "accueil",
+      "emplacement": "Ouverture, cercle « environnement »",
+      "role": "galerie",
+      "format": "1:1",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Macro photograph of a single fresh green leaf with tiny dew drops, backlit by a pale morning sky, centred, soft blurred background of pale green and white, natural colours, soft and luminous. Square composition, aspect ratio 1:1, subject centered, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, calm, clear and reassuring mood, palette of pale sea-green, sage, deep teal ink and a touch of terracotta, soft diffuse morning daylight from the side, tactile linen, stoneware, clear glass, pale oak, fresh leaves, set in a bright, simple country kitchen on an early winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/approche",
+      "fichier": "approche.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil, section « L'approche »",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A kitchen windowsill with three small terracotta pots of fresh herbs (rosemary, thyme, basil) and a glass carafe of water, soft morning light through a sheer linen curtain, natural colours, soft and luminous. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, calm, clear and reassuring mood, palette of pale sea-green, sage, deep teal ink and a touch of terracotta, soft diffuse morning daylight from the side, tactile linen, stoneware, clear glass, pale oak, fresh leaves, set in a bright, simple country kitchen on an early winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/consultations-ouverture",
+      "fichier": "consultations-ouverture.jpg",
+      "page": "consultations",
+      "emplacement": "Consultations, ouverture (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "A notebook open on blank pages, a fountain pen laid across it, a glass of water and a small sprig of rosemary on a pale oak table, soft side daylight, calm and orderly, the objects grouped on the right two-thirds of the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, calm, clear and reassuring mood, palette of pale sea-green, sage, deep teal ink and a touch of terracotta, soft diffuse morning daylight from the side, tactile linen, stoneware, clear glass, pale oak, fresh leaves, set in a bright, simple country kitchen on an early winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/consultations-ouverture",
+      "fichier": "consultations-ouverture-mobile.jpg",
+      "page": "consultations",
+      "emplacement": "Consultations, ouverture (téléphone)",
+      "role": "ouverture",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "A notebook open on blank pages, a fountain pen laid across it, a glass of water and a small sprig of rosemary on a pale oak table, soft side daylight, calm and orderly, the objects grouped on the right two-thirds of the frame. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, calm, clear and reassuring mood, palette of pale sea-green, sage, deep teal ink and a touch of terracotta, soft diffuse morning daylight from the side, tactile linen, stoneware, clear glass, pale oak, fresh leaves, set in a bright, simple country kitchen on an early winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/plan-soin",
+      "fichier": "plan-soin.jpg",
+      "page": "consultations",
+      "emplacement": "Consultations, section « Le plan personnalisé »",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Top view of a ceramic bowl filled with colourful anti-inflammatory food: steamed broccoli, blueberries, fresh turmeric root, sliced avocado, buckwheat and sesame, on linen, natural colours, soft and luminous. Landscape composition, aspect ratio 3:2. Editorial health photography, calm minimal composition, calm, clear and reassuring mood, palette of pale sea-green, sage, deep teal ink and a touch of terracotta, soft diffuse morning daylight from the side, tactile linen, stoneware, clear glass, pale oak, fresh leaves, set in a bright, simple country kitchen on an early winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/microscope",
+      "fichier": "microscope.jpg",
+      "page": "a-propos",
+      "emplacement": "À propos, section « La biologie, premier métier »",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "A vintage brass laboratory microscope beside an open old book with blank pages and a few glass slides, on a pale oak table, soft side daylight, natural colours, soft and luminous. Landscape composition, aspect ratio 3:2. Editorial health photography, calm minimal composition, calm, clear and reassuring mood, palette of pale sea-green, sage, deep teal ink and a touch of terracotta, soft diffuse morning daylight from the side, tactile linen, stoneware, clear glass, pale oak, fresh leaves, set in a bright, simple country kitchen on an early winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/ressources-ouverture",
+      "fichier": "ressources-ouverture.jpg",
+      "page": "ressources",
+      "emplacement": "Ressources, ouverture (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "A cup of herbal tea, a pair of simple over-ear headphones and two closed notebooks with blank covers resting on a linen cloth on a pale oak table, soft morning side light, the objects grouped on the right two-thirds of the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, calm, clear and reassuring mood, palette of pale sea-green, sage, deep teal ink and a touch of terracotta, soft diffuse morning daylight from the side, tactile linen, stoneware, clear glass, pale oak, fresh leaves, set in a bright, simple country kitchen on an early winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/ressources-ouverture",
+      "fichier": "ressources-ouverture-mobile.jpg",
+      "page": "ressources",
+      "emplacement": "Ressources, ouverture (téléphone)",
+      "role": "ouverture",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "A cup of herbal tea, a pair of simple over-ear headphones and two closed notebooks with blank covers resting on a linen cloth on a pale oak table, soft morning side light, the objects grouped on the right two-thirds of the frame. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, calm, clear and reassuring mood, palette of pale sea-green, sage, deep teal ink and a touch of terracotta, soft diffuse morning daylight from the side, tactile linen, stoneware, clear glass, pale oak, fresh leaves, set in a bright, simple country kitchen on an early winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/article-digestion",
+      "fichier": "article-digestion.jpg",
+      "page": "ressources",
+      "emplacement": "Ressources, carte de l'article sur les ballonnements",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A clear glass cup of fennel and fresh mint infusion with a few fennel seeds beside it, on linen, soft light, top three-quarter view, natural colours, soft and luminous. Landscape composition, aspect ratio 3:2. Editorial health photography, calm minimal composition, calm, clear and reassuring mood, palette of pale sea-green, sage, deep teal ink and a touch of terracotta, soft diffuse morning daylight from the side, tactile linen, stoneware, clear glass, pale oak, fresh leaves, set in a bright, simple country kitchen on an early winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/article-fatigue",
+      "fichier": "article-fatigue.jpg",
+      "page": "ressources",
+      "emplacement": "Ressources, carte de l'article sur la fatigue chronique",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A rumpled pale linen pillow and sheet in soft early morning light from a window, calm, intimate, nobody, natural colours, soft and luminous. Landscape composition, aspect ratio 3:2. Editorial health photography, calm minimal composition, calm, clear and reassuring mood, palette of pale sea-green, sage, deep teal ink and a touch of terracotta, soft diffuse morning daylight from the side, tactile linen, stoneware, clear glass, pale oak, fresh leaves, set in a bright, simple country kitchen on an early winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/podcast",
+      "fichier": "podcast.jpg",
+      "page": "ressources",
+      "emplacement": "Ressources, carte du podcast",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A simple pair of over-ear headphones resting on a pale wooden table beside a small green plant, soft daylight, natural colours, soft and luminous. Landscape composition, aspect ratio 3:2. Editorial health photography, calm minimal composition, calm, clear and reassuring mood, palette of pale sea-green, sage, deep teal ink and a touch of terracotta, soft diffuse morning daylight from the side, tactile linen, stoneware, clear glass, pale oak, fresh leaves, set in a bright, simple country kitchen on an early winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/page-404",
+      "fichier": "page-404.jpg",
+      "page": "404",
+      "emplacement": "Page 404, en tête (ordinateur)",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "One single empty clear glass laboratory test tube lying on a pale linen cloth, much empty space above, soft daylight, minimal and slightly poetic. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, calm, clear and reassuring mood, palette of pale sea-green, sage, deep teal ink and a touch of terracotta, soft diffuse morning daylight from the side, tactile linen, stoneware, clear glass, pale oak, fresh leaves, set in a bright, simple country kitchen on an early winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/page-404",
+      "fichier": "page-404-mobile.jpg",
+      "page": "404",
+      "emplacement": "Page 404, en tête (téléphone)",
+      "role": "404",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "indispensable",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "One single empty clear glass laboratory test tube lying on a pale linen cloth, much empty space above, soft daylight, minimal and slightly poetic. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, calm, clear and reassuring mood, palette of pale sea-green, sage, deep teal ink and a touch of terracotta, soft diffuse morning daylight from the side, tactile linen, stoneware, clear glass, pale oak, fresh leaves, set in a bright, simple country kitchen on an early winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+{
+  "dossier": "/Users/paul/Downloads/cablab-recu",
+  "date": "2026-12-14T14:52:03.800Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "logo.png",
+      "nom": "logo",
+      "drapeau": "logo",
+      "largeur": 1024,
+      "hauteur": 1024,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 397983,
+      "transparence": false,
+      "sujet": {
+        "x": 12.7,
+        "y": 8.1,
+        "l": 75.3,
+        "h": 83,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        48
+      ],
+      "cadrage_css": "49% 48%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "haut",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        }
+      ],
+      "qualite": {
+        "nettete": 32.5,
+        "bruit": 0.25,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "8c17332f0e0d0786",
+      "drapeaux": [
+        "logo"
+      ]
+    },
+    {
+      "fichier": "dr-estelle-zuily-medecin.jpg",
+      "nom": "dr-estelle-zuily-medecin",
+      "drapeau": "portrait",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 495535,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 7.8,
+        "l": 96.7,
+        "h": 76.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        45
+      ],
+      "cadrage_css": "49% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        }
+      ],
+      "qualite": {
+        "nettete": 62.5,
+        "bruit": 1,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "26a6d5b159113363",
+      "drapeaux": [
+        "portrait"
+      ]
+    },
+    {
+      "fichier": "roches-blanches.jpg",
+      "nom": "roches-blanches",
+      "drapeau": "portrait",
+      "largeur": 1600,
+      "hauteur": 2000,
+      "ratio": "4:5",
+      "ratio_valeur": 0.8,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 209614,
+      "transparence": false,
+      "sujet": {
+        "x": 35.1,
+        "y": 22.2,
+        "l": 30.4,
+        "h": 60.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        49
+      ],
+      "cadrage_css": "50% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "droite",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "haut",
+          "score": 0.82,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "bas",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        }
+      ],
+      "qualite": {
+        "nettete": 5.1,
+        "bruit": 0.36,
+        "compression": 1.7,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "1026666444242c08",
+      "drapeaux": [
+        "portrait",
+        "floue",
+        "compression visible",
+        "calme gauche/droite/haut/bas"
+      ]
+    },
+    {
+      "fichier": "dr-estelle-zuily-medecin-2.jpg",
+      "nom": "dr-estelle-zuily-medecin-2",
+      "drapeau": "portrait",
+      "largeur": 1847,
+      "hauteur": 1029,
+      "ratio": "16:9",
+      "ratio_valeur": 1.795,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 3484182,
+      "transparence": false,
+      "sujet": {
+        "x": 36.8,
+        "y": 25,
+        "l": 47.1,
+        "h": 57.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        52
+      ],
+      "cadrage_css": "60% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.23
+        }
+      ],
+      "qualite": {
+        "nettete": 117.8,
+        "bruit": 2.87,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "3688c2227a60baf4",
+      "drapeaux": [
+        "portrait"
+      ]
+    },
+    {
+      "fichier": "dr-estelle-zuily-medecin-3.jpg",
+      "nom": "dr-estelle-zuily-medecin-3",
+      "drapeau": "portrait",
+      "largeur": 1841,
+      "hauteur": 806,
+      "ratio": "21:9",
+      "ratio_valeur": 2.284,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 2482688,
+      "transparence": false,
+      "sujet": {
+        "x": 36.8,
+        "y": 23.5,
+        "l": 41.2,
+        "h": 58.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        53
+      ],
+      "cadrage_css": "56% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 120.2,
+        "bruit": 2.8,
+        "compression": 1.02,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "36aa8843237a6aa0",
+      "drapeaux": [
+        "portrait"
+      ]
+    },
+    {
+      "fichier": "dr-estelle-zuily-medecin-4.jpg",
+      "nom": "dr-estelle-zuily-medecin-4",
+      "drapeau": "portrait",
+      "largeur": 640,
+      "hauteur": 640,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 72385,
+      "transparence": false,
+      "sujet": {
+        "x": 39.7,
+        "y": 33.8,
+        "l": 17.6,
+        "h": 23.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        46
+      ],
+      "cadrage_css": "49% 46%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "droite",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 49.5,
+        "bruit": 1.22,
+        "compression": 1.18,
+        "faible": true,
+        "raisons": [
+          "640 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "c29e31b1f0b07324",
+      "drapeaux": [
+        "portrait",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "cabinet.jpg",
+      "nom": "cabinet",
+      "drapeau": "portrait",
+      "largeur": 1561,
+      "hauteur": 1178,
+      "ratio": "4:3",
+      "ratio_valeur": 1.325,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 1665513,
+      "transparence": false,
+      "sujet": {
+        "x": 22.2,
+        "y": 9.8,
+        "l": 56.3,
+        "h": 71.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        45
+      ],
+      "cadrage_css": "49% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.43,
+          "ton": "moyen",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "haut",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.41
+        }
+      ],
+      "qualite": {
+        "nettete": 23,
+        "bruit": 0.83,
+        "compression": 1.04,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "5eb1b3b29e2665bf",
+      "drapeaux": [
+        "portrait"
+      ]
+    },
+    {
+      "fichier": "jeune-croisee-chemins-nutrition.jpg",
+      "nom": "jeune-croisee-chemins-nutrition",
+      "drapeau": "portrait",
+      "largeur": 649,
+      "hauteur": 944,
+      "ratio": "0.69",
+      "ratio_valeur": 0.688,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 423826,
+      "transparence": false,
+      "sujet": {
+        "x": 8.6,
+        "y": 28.9,
+        "l": 54.2,
+        "h": 43.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        35,
+        50
+      ],
+      "cadrage_css": "35% 50%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "sombre",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 37.8,
+        "bruit": 1.04,
+        "compression": 1.03,
+        "faible": true,
+        "raisons": [
+          "649 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "JEÛNE · À LA CROISÉE DES CHEMINS · UN FILM ÉCRIT ET RÉALISÉ PAR · FABIEN MOINE · LEJEUNE-LE-FILM.COM",
+        "blocs": 5,
+        "surface": 18.8,
+        "details": [
+          {
+            "texte": "JEÛNE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "À LA CROISÉE DES CHEMINS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "UN FILM ÉCRIT ET RÉALISÉ PAR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FABIEN MOINE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LEJEUNE-LE-FILM.COM",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "fdbeaaabfefefdff",
+      "drapeaux": [
+        "portrait",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "pipette-laboratoire-cours-utilisation.jpg",
+      "nom": "pipette-laboratoire-cours-utilisation",
+      "drapeau": "portrait",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 228745,
+      "transparence": false,
+      "sujet": {
+        "x": 35.3,
+        "y": 33.8,
+        "l": 26.5,
+        "h": 36.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        53
+      ],
+      "cadrage_css": "48% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "droite",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "gauche",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 12.2,
+        "bruit": 0.4,
+        "compression": 1.31,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "379bdb58eaa9a5a4",
+      "drapeaux": [
+        "portrait",
+        "calme haut"
+      ]
+    }
+  ]
+}

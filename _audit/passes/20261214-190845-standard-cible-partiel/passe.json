@@ -1,0 +1,18 @@
+{
+ "id": "20261214-190845-standard-cible-partiel",
+ "date": "2026-12-14T18:11:41.368Z",
+ "date_locale": "2026-12-14T19:11:41+01:00",
+ "niveau": "standard",
+ "pages": "/,/consultations",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "parcours"
+ ],
+ "version": "1",
+ "echecs": 2,
+ "aRegarder": 18,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

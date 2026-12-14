@@ -1,0 +1,38 @@
+… fichiers
+  fait en 0 s
+… ouverture
+  fait en 6 s
+… mesures
+  fait en 8 s
+… mesures:balayage
+  fait en 0 s
+… films
+  fait en 33 s
+… bords
+  fait en 10 s
+… parcours:intro
+  fait en 16 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 7 s
+… parcours:hauteur
+  fait en 7 s
+… parcours:projet
+  fait en 0 s
+… ecran
+  fait en 2 s
+… fluidite
+  fait en 44 s
+… mouvement
+  fait en 15 s
+… vitesse
+  fait en 4 s
+… captures
+  fait en 22 s
+… safari
+  fait en 0 s
+
+Échecs : 2 · À regarder : 8 · Non lancé : 1
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --rapide --pages=/,/a-propos --seulement=fichiers,mesures
+Rapport : /home/claude/cablab-maquette/_audit/rapport/rapport.md (passe 20261214-162439-rapide-cible)
