@@ -105,8 +105,10 @@ function pied(c) {
       <ul>${navigation(c).map((k) => html`<li>${c.lien(k)}</li>`)}</ul>
     </nav>
     <div>
-      <p><strong>${c.t('commun.confort')}</strong></p>
+      <p><strong>${c.t('commun.rdvTitre')}</strong></p>
+      <p>${c.t('commun.rdvPied')}</p>
       <ul>
+        <li><a href="${c.site.rdv}" target="_blank" rel="noopener">Doctolib<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
         <li><a href="#haut" data-sans-transition>${c.t('commun.retourHaut')}</a></li>
       </ul>
       <p class="pied-legal">${c.t('commun.mentions')}<br>${c.t('commun.confidentialite')}</p>

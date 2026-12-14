@@ -25,6 +25,10 @@ const GEO = {
     arbre: { x: 1150, y: 300, l: 180, h: 200 },
     cypres: [[300, 470], [326, 474], [700, 452], [1240, 432], [1268, 436], [1480, 432]],
     soleil: [700, 150, 70],
+    nuages: [[330, 120, 1], [980, 80, .8], [1380, 170, 1.1]],
+    ferme: [780, 430, 1],
+    haies: [[180, 520], [240, 528], [610, 512], [1000, 496], [1060, 500], [1500, 512]],
+    zone: [0, 0, 1600, 900],
   },
   haut: {
     vb: '0 0 900 900',
@@ -36,23 +40,44 @@ const GEO = {
     arbre: { x: 560, y: 40, l: 230, h: 250 },
     cypres: [[90, 248], [116, 252], [420, 236]],
     soleil: [250, 110, 60],
+    nuages: [[160, 70, .8], [700, 150, 1]],
+    ferme: [330, 222, .9],
+    haies: [[70, 360], [120, 366], [600, 340], [650, 346]],
+    zone: [0, 0, 900, 900],
   },
 };
+
+/* Particules de saison : neige, pétales, rien en été, feuilles ; la forme suit data-saison de la section (CSS). */
+const particules = (g) => {
+  const [x0, , l, h] = g.zone;
+  let graine = 7;
+  const alea = () => { graine = (graine * 9301 + 49297) % 233280; return graine / 233280; };
+  return Array.from({ length: 26 }, () => {
+    const x = Math.round(x0 + alea() * l), t = (9 + alea() * 9).toFixed(1), d = (-alea() * 18).toFixed(1), dx = Math.round(-80 + alea() * 160);
+    return `<ellipse class="p-flocon" cx="${x}" cy="-30" rx="5" ry="5" style="--t:${t}s;--d:${d}s;--dx:${dx}px;--h:${h + 60}px"/>`;
+  }).join('');
+};
+const nuage = ([x, y, k]) => `<g class="p-nuage" transform="translate(${x} ${y}) scale(${k})"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="-38" cy="6" rx="42" ry="16"/><ellipse cx="44" cy="8" rx="46" ry="15"/><ellipse cx="6" cy="-14" rx="36" ry="18"/></g>`;
+const ferme = ([x, y, k]) => `<g class="p-ferme" transform="translate(${x} ${y}) scale(${k})"><rect class="p-ferme-mur" x="-46" y="-26" width="92" height="30"/><path class="p-ferme-toit" d="M-54 -24 L0 -48 L54 -24Z"/><rect class="p-ferme-mur" x="40" y="-14" width="34" height="18"/><path class="p-ferme-toit" d="M36 -12 L57 -24 L78 -12Z"/><rect class="p-ferme-porte" x="-8" y="-12" width="14" height="16"/></g>`;
 
 export const paysage = (forme) => {
   const g = GEO[forme];
   return brut(`<svg class="paysage paysage--${forme}" viewBox="${g.vb}" preserveAspectRatio="xMidYMax slice" aria-hidden="true" data-geo="${forme}">
   <rect class="p-ciel" x="-200" y="-200" width="2400" height="2400"/>
   <circle class="p-soleil" cx="${g.soleil[0]}" cy="${g.soleil[1]}" r="${g.soleil[2]}"/>
+  <g class="p-nuages">${g.nuages.map(nuage).join('')}</g>
   <path class="p-c1" d="${g.c1}"/>
   <path class="p-c2" d="${g.c2}"/>
   <path class="p-sillons" d="${g.sillons}"/>
   <svg class="p-arbre" x="${g.arbre.x}" y="${g.arbre.y}" width="${g.arbre.l}" height="${g.arbre.h}" viewBox="120 72 784 864"><use href="/assets/images/arbre.svg#arbre"/></svg>
   ${g.cypres.map(([x, y]) => `<ellipse class="p-cypres" cx="${x}" cy="${y - 30}" rx="9" ry="34"/>`).join('')}
+  ${ferme(g.ferme)}
+  ${g.haies.map(([x, y]) => `<circle class="p-haie" cx="${x}" cy="${y}" r="16"/>`).join('')}
   <path class="p-c3" d="${g.c3}"/>
   <path class="p-chemin" d="${g.chemin}"/>
   <path class="p-trace" d="${g.chemin}" pathLength="1"/>
   <g class="p-stations"></g>
+  <g class="p-flocons">${particules(g)}</g>
   <g class="p-marqueur"><circle class="p-halo" r="30"/><circle class="p-point" r="15"/></g>
 </svg>`);
 };

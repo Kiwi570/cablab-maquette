@@ -2,6 +2,23 @@
 
 Chaque version ajoute sa partie en tête de ce fichier, construite en comparant l'archive précédente et la nouvelle, jamais de mémoire.
 
+## v2 · audit d'expérience et version optimisée (15 décembre 2026)
+
+Construit en comparant l'archive v1 et la v2 (pages générées, `site.css`, `site.js`, `dessins.mjs`, `commun.mjs`, `cabinet.json`, `fr.json`, `site.json` ; les scripts du socle ne changent que par leur numéro de version ?v=2).
+
+- **Ouverture de l'accueil** : grappe de cercles plus grande, deux anneaux fins qui tournent lentement autour, cercles qui suivent légèrement la souris (chacun à sa profondeur) ; mentions « Illustration générée » en pastille claire, placées pour ne plus se chevaucher sur téléphone.
+- **Le moment « L'année qui vient »** : paysage enrichi (ferme du Lauragais, haies, nuages qui dérivent), particules de saison qui suivent la date sous le marqueur (feuilles en automne, neige en hiver, pétales au printemps, pollen en été) ; les cinq étapes sont nommées sur le chemin et **cliquables** : un toucher ou un clic mène directement à l'étape.
+- **Motifs** : le pictogramme des ondes reste lisible une fois apaisé ; chaque ligne réagit au survol.
+- **Bilans** : tubes redessinés (verre, reflet, graduations, liquide nuancé), bulles qui montent, petit balancement au survol.
+- **Honoraires** : sélecteur « Avec courrier · Sans courrier · Suivi avant avril » ; le montant, la barre et le détail se recomposent (95 € = 35 + 60, 95 €, 85 €).
+- **Ressources** : la carte du film montre la vraie affiche au lieu des bobines dessinées.
+- **Consultations** : les numéros du déroulé s'allument quand la ligne les atteint.
+- **À propos** : l'arbre du logo se balance doucement après avoir poussé.
+- **Infos pratiques** : nouvelle illustration de la visio (ordinateur, interlocuteur, onde de parole, voyant « en direct ») ; le cas « patients suivis avant le 15 avril 2026 » a sa barre.
+- **Pied de page** : colonne « Rendez-vous » (Doctolib, cabinet ou visio) à la place d'une colonne presque vide.
+- **Podcast** : égaliseur plus fin, en dégradé.
+- Audit complet du script (13 tailles, tous les modes, toutes les pages) : 1 échec trouvé (contraste des étiquettes d'étapes), corrigé et revérifié ; 0 échec.
+
 ## v1 · la base (14 décembre 2026)
 
 - **Direction « L'année qui vient »** : fond vert d'eau, sauge et encre pétrole, boutons terre cuite ; titres en Tenor Sans (capitales), texte en Plus Jakarta Sans, hébergées avec le site.

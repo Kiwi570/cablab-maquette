@@ -26,6 +26,7 @@ export default (c) => {
     <p class="ouv-info" data-info-cle><span class="point-vert" aria-hidden="true"></span>${c.t('accueil.hero.info')}</p>
   </div>
   <div class="cercles" data-iris-centre>
+    <svg class="anneaux" viewBox="0 0 100 100" aria-hidden="true" data-boucle-css><circle class="anneau anneau--1" cx="50" cy="50" r="49" data-effet="anneaux-tournent"/><circle class="anneau anneau--2" cx="50" cy="50" r="44"/><circle class="anneau-point" cx="50" cy="1" r="1.1"/><circle class="anneau-point anneau-point--2" cx="94" cy="50" r=".9"/></svg>
     <div class="cercle cercle--1" data-effet="cercles-respirent">${c.media({ nom: 'grok/cercle-eau', alt: c.s('accueil.hero.corps'), priorite: true, classe: 'cercle-media', sizes: '(max-width: 760px) 46vw, 26vw' })}</div>
     <div class="cercle cercle--2" data-effet="cercles-respirent">${c.media({ nom: 'grok/cercle-assiette', alt: c.s('accueil.hero.vie'), priorite: true, classe: 'cercle-media', sizes: '(max-width: 760px) 46vw, 26vw' })}</div>
     <span class="cercle-nom cercle-nom--1" aria-hidden="true">${c.t('accueil.hero.corps')}</span><span class="cercle-nom cercle-nom--2" aria-hidden="true">${c.t('accueil.hero.vie')}</span>
@@ -69,7 +70,7 @@ export default (c) => {
 </section>
 
 <section class="annee" id="annee" data-moment data-scene data-entete-cache data-masque-barre data-effet="annee-qui-vient" data-etapes='${brut(etapesJson.replace(/'/g, '&#39;'))}'>
-  <div class="annee-cadre" data-collant>
+  <div class="annee-cadre" data-collant data-boucle-css>
     ${paysage('large')}
     ${paysage('haut')}
     <div class="annee-panneau">
@@ -87,6 +88,9 @@ export default (c) => {
       </ol>
       <p class="annee-note masque-ecran-bas">${c.t('accueil.annee.note')}</p>
     </div>
+    <div class="annee-reperes" role="group" aria-label="${c.s('accueil.annee.aller')}">
+      ${d.etapes.map((e, i) => html`<button type="button" class="repere${[1, 4].includes(i) ? ' repere--haut' : ''}" data-repere="${String(i)}"><span class="visuellement-cache">${c.t('accueil.annee.allerA')} </span><span class="repere-pastille">${e.court}</span></button>`)}
+    </div>
     <p class="annee-instrument" aria-hidden="true"><span class="instr-n" data-semaine>0</span><span class="instr-l">${c.t('accueil.annee.semaine')}</span><span class="instr-m" data-mois></span><span class="instr-s" data-saison></span></p>
   </div>
 </section>
@@ -98,9 +102,9 @@ export default (c) => {
       <h2 data-anime="lignes">${c.t('accueil.bilans.titre')}</h2>
       <p data-anime>${c.t('accueil.bilans.texte')}</p>
     </div>
-    <ul class="tubes" data-visuel>
+    <ul class="tubes" data-visuel data-boucle-css>
       ${d.bilans.map((b, i) => html`<li class="tube-bloc tube--${b.id}" style="--niveau:${b.niveau};--i:${i}">
-        <span class="tube" aria-hidden="true"><span class="tube-liquide" data-effet="tubes-se-remplissent"></span><span class="tube-bouchon"></span></span>
+        <span class="tube" aria-hidden="true"><span class="tube-liquide" data-effet="tubes-se-remplissent"></span><span class="tube-bouchon"></span><span class="tube-bulle"></span><span class="tube-bulle"></span><span class="tube-bulle"></span></span>
         <div class="tube-texte"><h3>${b.titre}</h3><p class="puces">${b.marqueurs.map((m) => html`<span>${m}</span>`)}</p></div>
       </li>`)}
     </ul>
@@ -115,17 +119,20 @@ export default (c) => {
       <h2 data-anime="lignes">${c.t('accueil.honoraires.titre')}</h2>
       <p data-anime>${c.t('accueil.honoraires.texte')}</p>
     </div>
-    <div class="piece" data-visuel>
-      <p class="piece-total" data-prix>${euros(parcours.total)}</p>
+    <div class="piece" data-visuel data-honoraires='${brut(JSON.stringify(d.honoraires).replace(/'/g, '&#39;'))}'>
+      <div class="piece-choix" role="group" aria-label="${c.s('accueil.honoraires.choix')}">
+        ${d.honoraires.map((h, i) => html`<button type="button" class="piece-onglet" data-cas="${String(i)}" aria-pressed="${i === 0 ? 'true' : 'false'}">${h.court}</button>`)}
+      </div>
+      <p class="piece-total" data-prix aria-live="polite"><span data-total>${euros(parcours.total)}</span></p>
+      <p class="piece-condition" data-condition>${parcours.titre}, ${parcours.condition}</p>
       <div class="piece-barre" aria-hidden="true">
         <span class="piece-part piece-part--am" data-effet="honoraires-se-partagent" style="--part:${parcours.parts[0].montant / parcours.total}"></span><span class="piece-part piece-part--comp" style="--part:${parcours.parts[1].montant / parcours.total}"></span>
       </div>
       <dl class="piece-legende">
-        <div class="piece-l piece-l--am"><dt data-prix>${euros(parcours.parts[0].montant)}</dt><dd>${parcours.parts[0].texte}</dd></div>
-        <div class="piece-l piece-l--comp"><dt data-prix>${euros(parcours.parts[1].montant)}</dt><dd>${parcours.parts[1].texte}</dd></div>
+        <div class="piece-l piece-l--am"><dt data-prix data-part-m="0">${euros(parcours.parts[0].montant)}</dt><dd data-part-t="0">${parcours.parts[0].texte}</dd></div>
+        <div class="piece-l piece-l--comp"><dt data-prix data-part-m="1">${euros(parcours.parts[1].montant)}</dt><dd data-part-t="1">${parcours.parts[1].texte}</dd></div>
       </dl>
       <ul class="hono-autres">
-        <li>${c.t('accueil.honoraires.anciens')}</li>
         <li>${c.t('accueil.honoraires.acss')}</li>
         <li>${c.t('accueil.honoraires.difficultes')}</li>
       </ul>
@@ -166,7 +173,7 @@ export default (c) => {
         <h3>${c.lien('ressources', { ancre: r.id, texte: r.titre })}</h3>
       </li>`)}
       <li class="ress-carte ress-film">
-        <div class="film-visuel" aria-hidden="true" data-boucle-css><span class="bobine"></span><span class="bobine"></span></div>
+        <div class="film-cadre">${c.media({ nom: 'affiche-film', alt: d.film.titre, classe: 'film-mini', sizes: '160px' })}</div>
         <p class="etiquette">${c.t('accueil.ressources.film')} · ${String(d.film.annee)}</p>
         <h3>${c.lien('ressources', { ancre: 'film', texte: d.film.titre })}</h3>
         <p>${c.t('accueil.ressources.filmTexte')}</p>

@@ -33,7 +33,13 @@ export default (c) => {
       </article>
       <article class="lieu">
         <div class="visio" aria-hidden="true" data-visuel data-boucle-css>
-          <span class="visio-ecran"><span class="visio-point" data-effet="visio-signal"></span><span class="visio-point visio-point--2" data-effet="visio-signal"></span></span><span class="visio-pied"></span>
+          <svg class="visio-dessin" viewBox="0 0 320 220">
+            <rect class="v-ecran" x="40" y="18" width="240" height="150" rx="12"/>
+            <path class="v-socle" d="M14 178 H306 L292 196 H28Z"/>
+            <circle class="v-tete" cx="160" cy="70" r="22"/><path class="v-buste" d="M118 140 C122 112 140 100 160 100 S198 112 202 140Z"/>
+            <g class="v-onde" data-effet="visio-signal">${brut(Array.from({ length: 9 }, (_, i) => `<rect x="${222 + i * 6}" y="128" width="3" height="20" rx="1.5" style="--i:${i}"/>`).join(''))}</g>
+            <circle class="v-direct" cx="64" cy="40" r="5"/>
+          </svg>
         </div>
         <h3>${c.t('infos.lieux.visio')}</h3>
         <p>${c.t('infos.lieux.visioTexte')}</p>

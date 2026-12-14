@@ -1,56 +1,315 @@
 {
   "motifs": [
-    { "id": "poids", "titre": "Équilibre nutritionnel et poids", "detail": "Diabète, stéatose hépatique, risques cardiovasculaires : la santé métabolique, au-delà du chiffre de la balance.", "picto": "courbe" },
-    { "id": "fatigue", "titre": "Fatigue et maladies chroniques", "detail": "Fatigue qui dure, colopathie fonctionnelle, migraine, endométriose, maladies inflammatoires, anxiété.", "picto": "soleil" },
-    { "id": "prevention", "titre": "Prévention, à tous les âges", "detail": "Enfance, post-partum, ménopause : les moments où le corps change de besoins.", "picto": "ages" },
-    { "id": "neuro", "titre": "Neuroatypie", "detail": "Haut potentiel, troubles dys, TDAH, autisme : l'alimentation et le lien intestin-cerveau, chez l'enfant comme chez l'adulte.", "picto": "constellation" },
-    { "id": "ondes", "titre": "Électrosensibilité", "detail": "Un accompagnement proposé au cabinet depuis 2016, dans le cadre de la santé environnementale.", "picto": "ondes" }
+    {
+      "id": "poids",
+      "titre": "Équilibre nutritionnel et poids",
+      "detail": "Diabète, stéatose hépatique, risques cardiovasculaires : la santé métabolique, au-delà du chiffre de la balance.",
+      "picto": "courbe"
+    },
+    {
+      "id": "fatigue",
+      "titre": "Fatigue et maladies chroniques",
+      "detail": "Fatigue qui dure, colopathie fonctionnelle, migraine, endométriose, maladies inflammatoires, anxiété.",
+      "picto": "soleil"
+    },
+    {
+      "id": "prevention",
+      "titre": "Prévention, à tous les âges",
+      "detail": "Enfance, post-partum, ménopause : les moments où le corps change de besoins.",
+      "picto": "ages"
+    },
+    {
+      "id": "neuro",
+      "titre": "Neuroatypie",
+      "detail": "Haut potentiel, troubles dys, TDAH, autisme : l'alimentation et le lien intestin-cerveau, chez l'enfant comme chez l'adulte.",
+      "picto": "constellation"
+    },
+    {
+      "id": "ondes",
+      "titre": "Électrosensibilité",
+      "detail": "Un accompagnement proposé au cabinet depuis 2016, dans le cadre de la santé environnementale.",
+      "picto": "ondes"
+    }
   ],
   "etapes": [
-    { "id": "c1", "jours": 0, "quand": "Aujourd'hui", "titre": "Première consultation", "texte": "Votre histoire de santé, vos symptômes, votre mode de vie, votre environnement et vos objectifs. Puis les examens de biologie fonctionnelle, choisis avec vous." },
-    { "id": "c2", "jours": 21, "quand": "Environ 3 semaines après", "titre": "Deuxième consultation", "texte": "Vos résultats expliqués, et votre plan : alimentation anti-inflammatoire, supplémentation ciblée, activité physique, sommeil, gestion du stress." },
-    { "id": "bilan", "jours": 82, "quand": "2 mois plus tard", "titre": "Le bilan", "texte": "On regarde ensemble ce qui a bougé, et le plan s'ajuste." },
-    { "id": "suivi", "jours": 204, "jusqua": 265, "quand": "Puis tous les 4 à 6 mois", "titre": "Un suivi qui s'espace", "texte": "Les consultations s'éloignent à mesure que le plan devient le vôtre." },
-    { "id": "an", "jours": 365, "quand": "Ensuite, une fois par an", "titre": "Une consultation annuelle", "texte": "Si vous le souhaitez, un rendez-vous par an pour faire le point." }
+    {
+      "id": "c1",
+      "jours": 0,
+      "quand": "Aujourd'hui",
+      "titre": "Première consultation",
+      "texte": "Votre histoire de santé, vos symptômes, votre mode de vie, votre environnement et vos objectifs. Puis les examens de biologie fonctionnelle, choisis avec vous.",
+      "court": "Aujourd'hui"
+    },
+    {
+      "id": "c2",
+      "jours": 21,
+      "quand": "Environ 3 semaines après",
+      "titre": "Deuxième consultation",
+      "texte": "Vos résultats expliqués, et votre plan : alimentation anti-inflammatoire, supplémentation ciblée, activité physique, sommeil, gestion du stress.",
+      "court": "3 semaines"
+    },
+    {
+      "id": "bilan",
+      "jours": 82,
+      "quand": "2 mois plus tard",
+      "titre": "Le bilan",
+      "texte": "On regarde ensemble ce qui a bougé, et le plan s'ajuste.",
+      "court": "2 mois"
+    },
+    {
+      "id": "suivi",
+      "jours": 204,
+      "jusqua": 265,
+      "quand": "Puis tous les 4 à 6 mois",
+      "titre": "Un suivi qui s'espace",
+      "texte": "Les consultations s'éloignent à mesure que le plan devient le vôtre.",
+      "court": "4 à 6 mois"
+    },
+    {
+      "id": "an",
+      "jours": 365,
+      "quand": "Ensuite, une fois par an",
+      "titre": "Une consultation annuelle",
+      "texte": "Si vous le souhaitez, un rendez-vous par an pour faire le point.",
+      "court": "1 an"
+    }
   ],
   "bilans": [
-    { "id": "micro", "titre": "Vitamines et oligoéléments", "marqueurs": ["A", "C", "D", "B9", "B12", "zinc", "sélénium", "iode"], "niveau": 0.82 },
-    { "id": "hormones", "titre": "Hormones", "marqueurs": ["insuline", "cortisol", "TSH", "T3", "T4", "prégnénolone", "DHEA"], "niveau": 0.68 },
-    { "id": "questionnaires", "titre": "Questionnaires", "marqueurs": ["alimentation", "psychotraumatisme", "dépression", "neuroatypie"], "niveau": 0.5 },
-    { "id": "microbiote", "titre": "Microbiote", "marqueurs": ["perméabilité intestinale", "intolérances", "SIBO", "acides gras à chaîne courte"], "niveau": 0.6 },
-    { "id": "genomique", "titre": "Génomique", "marqueurs": ["ApoE", "MTHFR", "DIO2", "COMT"], "niveau": 0.4 }
+    {
+      "id": "micro",
+      "titre": "Vitamines et oligoéléments",
+      "marqueurs": [
+        "A",
+        "C",
+        "D",
+        "B9",
+        "B12",
+        "zinc",
+        "sélénium",
+        "iode"
+      ],
+      "niveau": 0.82
+    },
+    {
+      "id": "hormones",
+      "titre": "Hormones",
+      "marqueurs": [
+        "insuline",
+        "cortisol",
+        "TSH",
+        "T3",
+        "T4",
+        "prégnénolone",
+        "DHEA"
+      ],
+      "niveau": 0.68
+    },
+    {
+      "id": "questionnaires",
+      "titre": "Questionnaires",
+      "marqueurs": [
+        "alimentation",
+        "psychotraumatisme",
+        "dépression",
+        "neuroatypie"
+      ],
+      "niveau": 0.5
+    },
+    {
+      "id": "microbiote",
+      "titre": "Microbiote",
+      "marqueurs": [
+        "perméabilité intestinale",
+        "intolérances",
+        "SIBO",
+        "acides gras à chaîne courte"
+      ],
+      "niveau": 0.6
+    },
+    {
+      "id": "genomique",
+      "titre": "Génomique",
+      "marqueurs": [
+        "ApoE",
+        "MTHFR",
+        "DIO2",
+        "COMT"
+      ],
+      "niveau": 0.4
+    }
   ],
   "plan": [
-    { "titre": "Alimentation anti-inflammatoire", "texte": "Une assiette construite à partir de vos résultats et de vos habitudes." },
-    { "titre": "Supplémentation ciblée", "texte": "Seulement ce que vos bilans justifient." },
-    { "titre": "Activité physique", "texte": "À votre mesure, dans votre semaine." },
-    { "titre": "Sommeil", "texte": "Le rythme et les conditions de la récupération." },
-    { "titre": "Stress et traumatismes", "texte": "Leur place dans la santé du corps, prise au sérieux." }
+    {
+      "titre": "Alimentation anti-inflammatoire",
+      "texte": "Une assiette construite à partir de vos résultats et de vos habitudes."
+    },
+    {
+      "titre": "Supplémentation ciblée",
+      "texte": "Seulement ce que vos bilans justifient."
+    },
+    {
+      "titre": "Activité physique",
+      "texte": "À votre mesure, dans votre semaine."
+    },
+    {
+      "titre": "Sommeil",
+      "texte": "Le rythme et les conditions de la récupération."
+    },
+    {
+      "titre": "Stress et traumatismes",
+      "texte": "Leur place dans la santé du corps, prise au sérieux."
+    }
   ],
   "diplomes": [
-    { "annee": 1991, "titre": "Maîtrise de biologie humaine", "lieu": "Châtenay-Malabry" },
-    { "annee": 1999, "titre": "Diplôme d'État de docteur en pharmacie", "lieu": "Université Paris 11", "note": "Thèse : la santé et la précarité en France, mention très honorable" },
-    { "annee": 2009, "titre": "Diplôme d'État de docteur en médecine", "lieu": "Université Toulouse 3" },
-    { "annee": 2011, "titre": "DU Initiation à la direction de thèse en médecine générale", "lieu": "Université Toulouse 3" },
-    { "annee": 2015, "titre": "DU Alimentation, santé et micronutrition", "lieu": "Faculté de médecine de Dijon" },
-    { "annee": 2025, "titre": "Certification « Concevoir, animer et évaluer une action de formation »", "lieu": "RS6984" }
+    {
+      "annee": 1991,
+      "titre": "Maîtrise de biologie humaine",
+      "lieu": "Châtenay-Malabry"
+    },
+    {
+      "annee": 1999,
+      "titre": "Diplôme d'État de docteur en pharmacie",
+      "lieu": "Université Paris 11",
+      "note": "Thèse : la santé et la précarité en France, mention très honorable"
+    },
+    {
+      "annee": 2009,
+      "titre": "Diplôme d'État de docteur en médecine",
+      "lieu": "Université Toulouse 3"
+    },
+    {
+      "annee": 2011,
+      "titre": "DU Initiation à la direction de thèse en médecine générale",
+      "lieu": "Université Toulouse 3"
+    },
+    {
+      "annee": 2015,
+      "titre": "DU Alimentation, santé et micronutrition",
+      "lieu": "Faculté de médecine de Dijon"
+    },
+    {
+      "annee": 2025,
+      "titre": "Certification « Concevoir, animer et évaluer une action de formation »",
+      "lieu": "RS6984"
+    }
   ],
   "travaux": [
-    { "annee": 2021, "texte": "Cours DPC en e-learning sur le microbiote intestinal" },
-    { "annee": 2017, "texte": "Mémoire de DU : troubles du spectre autistique, alimentation et micronutrition (mention très bien)" },
-    { "annee": 2014, "texte": "Thèse de médecine : la relation médecin-patient et le recours aux médecines non conventionnelles, étude qualitative auprès de 11 patients (mention très honorable)" },
-    { "annee": 2009, "texte": "Conférence au Congrès du Collège national des généralistes enseignants, Toulouse" },
-    { "annee": 1999, "texte": "Thèse de pharmacie : la santé et la précarité en France (mention très honorable)" }
+    {
+      "annee": 2021,
+      "texte": "Cours DPC en e-learning sur le microbiote intestinal"
+    },
+    {
+      "annee": 2017,
+      "texte": "Mémoire de DU : troubles du spectre autistique, alimentation et micronutrition (mention très bien)"
+    },
+    {
+      "annee": 2014,
+      "texte": "Thèse de médecine : la relation médecin-patient et le recours aux médecines non conventionnelles, étude qualitative auprès de 11 patients (mention très honorable)"
+    },
+    {
+      "annee": 2009,
+      "texte": "Conférence au Congrès du Collège national des généralistes enseignants, Toulouse"
+    },
+    {
+      "annee": 1999,
+      "texte": "Thèse de pharmacie : la santé et la précarité en France (mention très honorable)"
+    }
   ],
   "honoraires": [
-    { "id": "parcours", "titre": "Dans le parcours de soins coordonnés", "condition": "avec un courrier de votre médecin traitant", "total": 95, "parts": [ { "montant": 35, "texte": "pris en charge par l'Assurance Maladie, télétransmis par la carte Vitale" }, { "montant": 60, "texte": "acte complémentaire de nutrition, hors nomenclature : une facture vous est remise pour votre mutuelle" } ] },
-    { "id": "hors", "titre": "Hors parcours de soins", "condition": "sans courrier", "total": 95, "parts": [ { "montant": 95, "texte": "remboursement possible par l'Assurance Maladie et, selon votre contrat, par votre mutuelle" } ] },
-    { "id": "anciens", "titre": "Patients suivis avant le 15 avril 2026", "condition": "", "total": 85, "parts": [] }
+    {
+      "id": "parcours",
+      "titre": "Dans le parcours de soins coordonnés",
+      "condition": "avec un courrier de votre médecin traitant",
+      "total": 95,
+      "parts": [
+        {
+          "montant": 35,
+          "texte": "pris en charge par l'Assurance Maladie, télétransmis par la carte Vitale"
+        },
+        {
+          "montant": 60,
+          "texte": "acte complémentaire de nutrition, hors nomenclature : une facture vous est remise pour votre mutuelle"
+        }
+      ],
+      "court": "Avec courrier"
+    },
+    {
+      "id": "hors",
+      "titre": "Hors parcours de soins",
+      "condition": "sans courrier",
+      "total": 95,
+      "parts": [
+        {
+          "montant": 95,
+          "texte": "remboursement possible par l'Assurance Maladie et, selon votre contrat, par votre mutuelle"
+        }
+      ],
+      "court": "Sans courrier"
+    },
+    {
+      "id": "anciens",
+      "titre": "Patients suivis avant le 15 avril 2026",
+      "condition": "tarif maintenu",
+      "total": 85,
+      "parts": [
+        {
+          "montant": 85,
+          "texte": "tarif maintenu pour les patients suivis avant le 15 avril 2026"
+        }
+      ],
+      "court": "Suivi avant avril"
+    }
   ],
   "ressources": [
-    { "id": "ballonnements", "type": "Article", "titre": "Ballonnements et troubles digestifs : éléments de compréhension et prise en charge", "resume": "Quand les ballonnements deviennent chroniques, plusieurs causes peuvent se mêler : déséquilibre du microbiote du côlon, prolifération bactérienne de l'intestin grêle (SIBO ou IMO), hypersensibilité viscérale, stress chronique, antécédents de psychotraumatisme. L'approche fonctionnelle cherche les causes qui dominent chez vous, avec une évaluation du microbiote.", "points": ["Dysbiose du côlon", "SIBO ou IMO", "Hypersensibilité viscérale", "Stress chronique", "Psychotraumatisme"], "image": "grok/article-digestion" },
-    { "id": "fatigue", "type": "Article", "titre": "Fatigue chronique : causes possibles et approche en médecine fonctionnelle", "resume": "La fatigue persiste parfois alors que les bilans standards sont normaux. Parmi les pistes : déséquilibres du microbiote, inflammation de bas grade, perturbations de l'axe hypothalamo-hypophyso-surrénalien, carences en micronutriments (fer, vitamine B12, magnésium), troubles du sommeil.", "points": ["Microbiote", "Inflammation de bas grade", "Axe du stress", "Fer, B12, magnésium", "Sommeil"], "image": "grok/article-fatigue" },
-    { "id": "podcast", "type": "Podcast", "titre": "Neuroatypie : haut potentiel, TDAH, dys, autisme", "resume": "Un podcast sur la neuroatypie, à écouter sur le site de l'émission Atypeople.", "points": ["HPI", "TDAH", "Troubles dys", "Autisme"], "image": "grok/podcast", "lien": "https://atypeople.lepodcast.fr", "lienTexte": "Écouter sur atypeople.lepodcast.fr" }
+    {
+      "id": "ballonnements",
+      "type": "Article",
+      "titre": "Ballonnements et troubles digestifs : éléments de compréhension et prise en charge",
+      "resume": "Quand les ballonnements deviennent chroniques, plusieurs causes peuvent se mêler : déséquilibre du microbiote du côlon, prolifération bactérienne de l'intestin grêle (SIBO ou IMO), hypersensibilité viscérale, stress chronique, antécédents de psychotraumatisme. L'approche fonctionnelle cherche les causes qui dominent chez vous, avec une évaluation du microbiote.",
+      "points": [
+        "Dysbiose du côlon",
+        "SIBO ou IMO",
+        "Hypersensibilité viscérale",
+        "Stress chronique",
+        "Psychotraumatisme"
+      ],
+      "image": "grok/article-digestion"
+    },
+    {
+      "id": "fatigue",
+      "type": "Article",
+      "titre": "Fatigue chronique : causes possibles et approche en médecine fonctionnelle",
+      "resume": "La fatigue persiste parfois alors que les bilans standards sont normaux. Parmi les pistes : déséquilibres du microbiote, inflammation de bas grade, perturbations de l'axe hypothalamo-hypophyso-surrénalien, carences en micronutriments (fer, vitamine B12, magnésium), troubles du sommeil.",
+      "points": [
+        "Microbiote",
+        "Inflammation de bas grade",
+        "Axe du stress",
+        "Fer, B12, magnésium",
+        "Sommeil"
+      ],
+      "image": "grok/article-fatigue"
+    },
+    {
+      "id": "podcast",
+      "type": "Podcast",
+      "titre": "Neuroatypie : haut potentiel, TDAH, dys, autisme",
+      "resume": "Un podcast sur la neuroatypie, à écouter sur le site de l'émission Atypeople.",
+      "points": [
+        "HPI",
+        "TDAH",
+        "Troubles dys",
+        "Autisme"
+      ],
+      "image": "grok/podcast",
+      "lien": "https://atypeople.lepodcast.fr",
+      "lienTexte": "Écouter sur atypeople.lepodcast.fr"
+    }
   ],
-  "film": { "titre": "Le jeûne à la croisée des chemins", "auteur": "Fabien Moine", "annee": 2018, "lien": "https://onpassealacte.fr", "lienTexte": "Voir le film sur onpassealacte.fr" }
+  "film": {
+    "titre": "Le jeûne à la croisée des chemins",
+    "auteur": "Fabien Moine",
+    "annee": 2018,
+    "lien": "https://onpassealacte.fr",
+    "lienTexte": "Voir le film sur onpassealacte.fr"
+  }
 }

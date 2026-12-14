@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/tenor-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Tenor Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Plus Jakarta Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Tenor repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Jakarta repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#ECF1EC">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -120,6 +120,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="ouv-info" data-info-cle><span class="point-vert" aria-hidden="true"></span>Au cabinet de Labastide-Beauvoir, près de Toulouse · ou en visio</p>
   </div>
   <div class="cercles" data-iris-centre>
+    <svg class="anneaux" viewBox="0 0 100 100" aria-hidden="true" data-boucle-css><circle class="anneau anneau--1" cx="50" cy="50" r="49" data-effet="anneaux-tournent"/><circle class="anneau anneau--2" cx="50" cy="50" r="44"/><circle class="anneau-point" cx="50" cy="1" r="1.1"/><circle class="anneau-point anneau-point--2" cx="94" cy="50" r=".9"/></svg>
     <div class="cercle cercle--1" data-effet="cercles-respirent"><figure class="media cercle-media" data-grok data-prioritaire style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/grok/cercle-eau-1160.webp" srcset="/assets/images/grok/cercle-eau-480.webp 480w, /assets/images/grok/cercle-eau-800.webp 800w, /assets/images/grok/cercle-eau-1160.webp 1160w" sizes="(max-width: 760px) 46vw, 26vw" alt="corps" width="1160" height="1160" fetchpriority="high" loading="eager" decoding="sync">
@@ -188,33 +189,41 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="annee" id="annee" data-moment data-scene data-entete-cache data-masque-barre data-effet="annee-qui-vient" data-etapes='[{"id":"c1","jours":0,"jusqua":null},{"id":"c2","jours":21,"jusqua":null},{"id":"bilan","jours":82,"jusqua":null},{"id":"suivi","jours":204,"jusqua":265},{"id":"an","jours":365,"jusqua":null}]'>
-  <div class="annee-cadre" data-collant>
+  <div class="annee-cadre" data-collant data-boucle-css>
     <svg class="paysage paysage--large" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" data-geo="large">
   <rect class="p-ciel" x="-200" y="-200" width="2400" height="2400"/>
   <circle class="p-soleil" cx="700" cy="150" r="70"/>
+  <g class="p-nuages"><g class="p-nuage" transform="translate(330 120) scale(1)"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="-38" cy="6" rx="42" ry="16"/><ellipse cx="44" cy="8" rx="46" ry="15"/><ellipse cx="6" cy="-14" rx="36" ry="18"/></g><g class="p-nuage" transform="translate(980 80) scale(0.8)"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="-38" cy="6" rx="42" ry="16"/><ellipse cx="44" cy="8" rx="46" ry="15"/><ellipse cx="6" cy="-14" rx="36" ry="18"/></g><g class="p-nuage" transform="translate(1380 170) scale(1.1)"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="-38" cy="6" rx="42" ry="16"/><ellipse cx="44" cy="8" rx="46" ry="15"/><ellipse cx="6" cy="-14" rx="36" ry="18"/></g></g>
   <path class="p-c1" d="M0 470 C 200 420 380 452 560 432 S 900 380 1100 410 S 1450 442 1600 402 V900 H0Z"/>
   <path class="p-c2" d="M0 560 C 180 522 330 542 520 522 S 860 470 1060 500 S 1400 542 1600 502 V900 H0Z"/>
   <path class="p-sillons" d="M40 600 C 300 560 600 580 900 548 M60 640 C 360 600 640 620 980 588 M820 600 C 1060 560 1300 590 1580 560"/>
   <svg class="p-arbre" x="1150" y="300" width="180" height="200" viewBox="120 72 784 864"><use href="/assets/images/arbre.svg#arbre"/></svg>
   <ellipse class="p-cypres" cx="300" cy="440" rx="9" ry="34"/><ellipse class="p-cypres" cx="326" cy="444" rx="9" ry="34"/><ellipse class="p-cypres" cx="700" cy="422" rx="9" ry="34"/><ellipse class="p-cypres" cx="1240" cy="402" rx="9" ry="34"/><ellipse class="p-cypres" cx="1268" cy="406" rx="9" ry="34"/><ellipse class="p-cypres" cx="1480" cy="402" rx="9" ry="34"/>
+  <g class="p-ferme" transform="translate(780 430) scale(1)"><rect class="p-ferme-mur" x="-46" y="-26" width="92" height="30"/><path class="p-ferme-toit" d="M-54 -24 L0 -48 L54 -24Z"/><rect class="p-ferme-mur" x="40" y="-14" width="34" height="18"/><path class="p-ferme-toit" d="M36 -12 L57 -24 L78 -12Z"/><rect class="p-ferme-porte" x="-8" y="-12" width="14" height="16"/></g>
+  <circle class="p-haie" cx="180" cy="520" r="16"/><circle class="p-haie" cx="240" cy="528" r="16"/><circle class="p-haie" cx="610" cy="512" r="16"/><circle class="p-haie" cx="1000" cy="496" r="16"/><circle class="p-haie" cx="1060" cy="500" r="16"/><circle class="p-haie" cx="1500" cy="512" r="16"/>
   <path class="p-c3" d="M0 690 C 200 648 420 668 620 650 S 1000 606 1200 634 S 1480 668 1600 628 V900 H0Z"/>
   <path class="p-chemin" d="M270 826 C 380 800 420 724 530 726 S 720 790 850 742 S 1040 626 1160 636 S 1330 664 1380 596"/>
   <path class="p-trace" d="M270 826 C 380 800 420 724 530 726 S 720 790 850 742 S 1040 626 1160 636 S 1330 664 1380 596" pathLength="1"/>
   <g class="p-stations"></g>
+  <g class="p-flocons"><ellipse class="p-flocon" cx="785" cy="-30" rx="5" ry="5" style="--t:14.0s;--d:-2.1s;--dx:-41px;--h:960px"/><ellipse class="p-flocon" cx="709" cy="-30" rx="5" ry="5" style="--t:13.6s;--d:-1.4s;--dx:61px;--h:960px"/><ellipse class="p-flocon" cx="943" cy="-30" rx="5" ry="5" style="--t:12.7s;--d:-5.1s;--dx:45px;--h:960px"/><ellipse class="p-flocon" cx="1052" cy="-30" rx="5" ry="5" style="--t:9.7s;--d:-9.0s;--dx:-42px;--h:960px"/><ellipse class="p-flocon" cx="1075" cy="-30" rx="5" ry="5" style="--t:10.4s;--d:-10.1s;--dx:-2px;--h:960px"/><ellipse class="p-flocon" cx="282" cy="-30" rx="5" ry="5" style="--t:9.5s;--d:-16.9s;--dx:75px;--h:960px"/><ellipse class="p-flocon" cx="193" cy="-30" rx="5" ry="5" style="--t:13.0s;--d:-17.2s;--dx:-50px;--h:960px"/><ellipse class="p-flocon" cx="671" cy="-30" rx="5" ry="5" style="--t:14.0s;--d:-12.1s;--dx:-35px;--h:960px"/><ellipse class="p-flocon" cx="273" cy="-30" rx="5" ry="5" style="--t:17.9s;--d:-8.0s;--dx:-43px;--h:960px"/><ellipse class="p-flocon" cx="875" cy="-30" rx="5" ry="5" style="--t:12.0s;--d:-2.8s;--dx:44px;--h:960px"/><ellipse class="p-flocon" cx="563" cy="-30" rx="5" ry="5" style="--t:12.2s;--d:-1.4s;--dx:68px;--h:960px"/><ellipse class="p-flocon" cx="382" cy="-30" rx="5" ry="5" style="--t:17.0s;--d:-8.5s;--dx:-42px;--h:960px"/><ellipse class="p-flocon" cx="965" cy="-30" rx="5" ry="5" style="--t:12.6s;--d:-13.7s;--dx:24px;--h:960px"/><ellipse class="p-flocon" cx="218" cy="-30" rx="5" ry="5" style="--t:11.0s;--d:-8.1s;--dx:-66px;--h:960px"/><ellipse class="p-flocon" cx="76" cy="-30" rx="5" ry="5" style="--t:12.7s;--d:-12.3s;--dx:24px;--h:960px"/><ellipse class="p-flocon" cx="1528" cy="-30" rx="5" ry="5" style="--t:11.9s;--d:-7.9s;--dx:-1px;--h:960px"/><ellipse class="p-flocon" cx="702" cy="-30" rx="5" ry="5" style="--t:16.5s;--d:-8.1s;--dx:-10px;--h:960px"/><ellipse class="p-flocon" cx="422" cy="-30" rx="5" ry="5" style="--t:11.1s;--d:-13.4s;--dx:-59px;--h:960px"/><ellipse class="p-flocon" cx="433" cy="-30" rx="5" ry="5" style="--t:15.9s;--d:-15.5s;--dx:75px;--h:960px"/><ellipse class="p-flocon" cx="1483" cy="-30" rx="5" ry="5" style="--t:16.7s;--d:-13.5s;--dx:22px;--h:960px"/><ellipse class="p-flocon" cx="887" cy="-30" rx="5" ry="5" style="--t:9.2s;--d:-5.8s;--dx:-23px;--h:960px"/><ellipse class="p-flocon" cx="344" cy="-30" rx="5" ry="5" style="--t:12.5s;--d:-12.3s;--dx:38px;--h:960px"/><ellipse class="p-flocon" cx="427" cy="-30" rx="5" ry="5" style="--t:17.6s;--d:-0.1s;--dx:-22px;--h:960px"/><ellipse class="p-flocon" cx="937" cy="-30" rx="5" ry="5" style="--t:13.0s;--d:-1.6s;--dx:78px;--h:960px"/><ellipse class="p-flocon" cx="730" cy="-30" rx="5" ry="5" style="--t:16.9s;--d:-10.6s;--dx:-5px;--h:960px"/><ellipse class="p-flocon" cx="200" cy="-30" rx="5" ry="5" style="--t:16.1s;--d:-16.1s;--dx:-38px;--h:960px"/></g>
   <g class="p-marqueur"><circle class="p-halo" r="30"/><circle class="p-point" r="15"/></g>
 </svg>
     <svg class="paysage paysage--haut" viewBox="0 0 900 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" data-geo="haut">
   <rect class="p-ciel" x="-200" y="-200" width="2400" height="2400"/>
   <circle class="p-soleil" cx="250" cy="110" r="60"/>
+  <g class="p-nuages"><g class="p-nuage" transform="translate(160 70) scale(0.8)"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="-38" cy="6" rx="42" ry="16"/><ellipse cx="44" cy="8" rx="46" ry="15"/><ellipse cx="6" cy="-14" rx="36" ry="18"/></g><g class="p-nuage" transform="translate(700 150) scale(1)"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="-38" cy="6" rx="42" ry="16"/><ellipse cx="44" cy="8" rx="46" ry="15"/><ellipse cx="6" cy="-14" rx="36" ry="18"/></g></g>
   <path class="p-c1" d="M0 250 C 200 214 420 240 600 214 S 820 196 900 204 V900 H0Z"/>
   <path class="p-c2" d="M0 380 C 180 344 380 372 560 346 S 800 326 900 336 V900 H0Z"/>
   <path class="p-sillons" d="M40 440 C 300 404 560 424 860 388 M40 500 C 300 464 560 484 860 448"/>
   <svg class="p-arbre" x="560" y="40" width="230" height="250" viewBox="120 72 784 864"><use href="/assets/images/arbre.svg#arbre"/></svg>
   <ellipse class="p-cypres" cx="90" cy="218" rx="9" ry="34"/><ellipse class="p-cypres" cx="116" cy="222" rx="9" ry="34"/><ellipse class="p-cypres" cx="420" cy="206" rx="9" ry="34"/>
+  <g class="p-ferme" transform="translate(330 222) scale(0.9)"><rect class="p-ferme-mur" x="-46" y="-26" width="92" height="30"/><path class="p-ferme-toit" d="M-54 -24 L0 -48 L54 -24Z"/><rect class="p-ferme-mur" x="40" y="-14" width="34" height="18"/><path class="p-ferme-toit" d="M36 -12 L57 -24 L78 -12Z"/><rect class="p-ferme-porte" x="-8" y="-12" width="14" height="16"/></g>
+  <circle class="p-haie" cx="70" cy="360" r="16"/><circle class="p-haie" cx="120" cy="366" r="16"/><circle class="p-haie" cx="600" cy="340" r="16"/><circle class="p-haie" cx="650" cy="346" r="16"/>
   <path class="p-c3" d="M0 600 C 220 566 420 592 620 566 S 820 548 900 556 V900 H0Z"/>
   <path class="p-chemin" d="M130 380 C 360 360 640 380 740 440 S 420 560 240 620 S 260 760 480 780 S 740 800 770 840"/>
   <path class="p-trace" d="M130 380 C 360 360 640 380 740 440 S 420 560 240 620 S 260 760 480 780 S 740 800 770 840" pathLength="1"/>
   <g class="p-stations"></g>
+  <g class="p-flocons"><ellipse class="p-flocon" cx="441" cy="-30" rx="5" ry="5" style="--t:14.0s;--d:-2.1s;--dx:-41px;--h:960px"/><ellipse class="p-flocon" cx="399" cy="-30" rx="5" ry="5" style="--t:13.6s;--d:-1.4s;--dx:61px;--h:960px"/><ellipse class="p-flocon" cx="530" cy="-30" rx="5" ry="5" style="--t:12.7s;--d:-5.1s;--dx:45px;--h:960px"/><ellipse class="p-flocon" cx="592" cy="-30" rx="5" ry="5" style="--t:9.7s;--d:-9.0s;--dx:-42px;--h:960px"/><ellipse class="p-flocon" cx="605" cy="-30" rx="5" ry="5" style="--t:10.4s;--d:-10.1s;--dx:-2px;--h:960px"/><ellipse class="p-flocon" cx="159" cy="-30" rx="5" ry="5" style="--t:9.5s;--d:-16.9s;--dx:75px;--h:960px"/><ellipse class="p-flocon" cx="109" cy="-30" rx="5" ry="5" style="--t:13.0s;--d:-17.2s;--dx:-50px;--h:960px"/><ellipse class="p-flocon" cx="377" cy="-30" rx="5" ry="5" style="--t:14.0s;--d:-12.1s;--dx:-35px;--h:960px"/><ellipse class="p-flocon" cx="153" cy="-30" rx="5" ry="5" style="--t:17.9s;--d:-8.0s;--dx:-43px;--h:960px"/><ellipse class="p-flocon" cx="492" cy="-30" rx="5" ry="5" style="--t:12.0s;--d:-2.8s;--dx:44px;--h:960px"/><ellipse class="p-flocon" cx="317" cy="-30" rx="5" ry="5" style="--t:12.2s;--d:-1.4s;--dx:68px;--h:960px"/><ellipse class="p-flocon" cx="215" cy="-30" rx="5" ry="5" style="--t:17.0s;--d:-8.5s;--dx:-42px;--h:960px"/><ellipse class="p-flocon" cx="543" cy="-30" rx="5" ry="5" style="--t:12.6s;--d:-13.7s;--dx:24px;--h:960px"/><ellipse class="p-flocon" cx="122" cy="-30" rx="5" ry="5" style="--t:11.0s;--d:-8.1s;--dx:-66px;--h:960px"/><ellipse class="p-flocon" cx="43" cy="-30" rx="5" ry="5" style="--t:12.7s;--d:-12.3s;--dx:24px;--h:960px"/><ellipse class="p-flocon" cx="860" cy="-30" rx="5" ry="5" style="--t:11.9s;--d:-7.9s;--dx:-1px;--h:960px"/><ellipse class="p-flocon" cx="395" cy="-30" rx="5" ry="5" style="--t:16.5s;--d:-8.1s;--dx:-10px;--h:960px"/><ellipse class="p-flocon" cx="238" cy="-30" rx="5" ry="5" style="--t:11.1s;--d:-13.4s;--dx:-59px;--h:960px"/><ellipse class="p-flocon" cx="243" cy="-30" rx="5" ry="5" style="--t:15.9s;--d:-15.5s;--dx:75px;--h:960px"/><ellipse class="p-flocon" cx="834" cy="-30" rx="5" ry="5" style="--t:16.7s;--d:-13.5s;--dx:22px;--h:960px"/><ellipse class="p-flocon" cx="499" cy="-30" rx="5" ry="5" style="--t:9.2s;--d:-5.8s;--dx:-23px;--h:960px"/><ellipse class="p-flocon" cx="194" cy="-30" rx="5" ry="5" style="--t:12.5s;--d:-12.3s;--dx:38px;--h:960px"/><ellipse class="p-flocon" cx="240" cy="-30" rx="5" ry="5" style="--t:17.6s;--d:-0.1s;--dx:-22px;--h:960px"/><ellipse class="p-flocon" cx="527" cy="-30" rx="5" ry="5" style="--t:13.0s;--d:-1.6s;--dx:78px;--h:960px"/><ellipse class="p-flocon" cx="411" cy="-30" rx="5" ry="5" style="--t:16.9s;--d:-10.6s;--dx:-5px;--h:960px"/><ellipse class="p-flocon" cx="113" cy="-30" rx="5" ry="5" style="--t:16.1s;--d:-16.1s;--dx:-38px;--h:960px"/></g>
   <g class="p-marqueur"><circle class="p-halo" r="30"/><circle class="p-point" r="15"/></g>
 </svg>
     <div class="annee-panneau">
@@ -252,6 +261,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </ol>
       <p class="annee-note masque-ecran-bas">Dates indicatives, calculées à partir d&#39;aujourd&#39;hui : le rythme s&#39;ajuste avec vous.</p>
     </div>
+    <div class="annee-reperes" role="group" aria-label="Aller à une étape">
+      <button type="button" class="repere" data-repere="0"><span class="visuellement-cache">Aller à l&#39;étape : </span><span class="repere-pastille">Aujourd&#39;hui</span></button><button type="button" class="repere repere--haut" data-repere="1"><span class="visuellement-cache">Aller à l&#39;étape : </span><span class="repere-pastille">3 semaines</span></button><button type="button" class="repere" data-repere="2"><span class="visuellement-cache">Aller à l&#39;étape : </span><span class="repere-pastille">2 mois</span></button><button type="button" class="repere" data-repere="3"><span class="visuellement-cache">Aller à l&#39;étape : </span><span class="repere-pastille">4 à 6 mois</span></button><button type="button" class="repere repere--haut" data-repere="4"><span class="visuellement-cache">Aller à l&#39;étape : </span><span class="repere-pastille">1 an</span></button>
+    </div>
     <p class="annee-instrument" aria-hidden="true"><span class="instr-n" data-semaine>0</span><span class="instr-l">semaine</span><span class="instr-m" data-mois></span><span class="instr-s" data-saison></span></p>
   </div>
 </section>
@@ -262,21 +274,21 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <h2 data-anime="lignes">Ce que regardent les bilans</h2>
       <p data-anime>Les examens sont choisis avec vous, selon vos besoins et vos souhaits, dès la première consultation. Ils se répartissent en cinq familles.</p>
     </div>
-    <ul class="tubes" data-visuel>
+    <ul class="tubes" data-visuel data-boucle-css>
       <li class="tube-bloc tube--micro" style="--niveau:0.82;--i:0">
-        <span class="tube" aria-hidden="true"><span class="tube-liquide" data-effet="tubes-se-remplissent"></span><span class="tube-bouchon"></span></span>
+        <span class="tube" aria-hidden="true"><span class="tube-liquide" data-effet="tubes-se-remplissent"></span><span class="tube-bouchon"></span><span class="tube-bulle"></span><span class="tube-bulle"></span><span class="tube-bulle"></span></span>
         <div class="tube-texte"><h3>Vitamines et oligoéléments</h3><p class="puces"><span>A</span><span>C</span><span>D</span><span>B9</span><span>B12</span><span>zinc</span><span>sélénium</span><span>iode</span></p></div>
       </li><li class="tube-bloc tube--hormones" style="--niveau:0.68;--i:1">
-        <span class="tube" aria-hidden="true"><span class="tube-liquide" data-effet="tubes-se-remplissent"></span><span class="tube-bouchon"></span></span>
+        <span class="tube" aria-hidden="true"><span class="tube-liquide" data-effet="tubes-se-remplissent"></span><span class="tube-bouchon"></span><span class="tube-bulle"></span><span class="tube-bulle"></span><span class="tube-bulle"></span></span>
         <div class="tube-texte"><h3>Hormones</h3><p class="puces"><span>insuline</span><span>cortisol</span><span>TSH</span><span>T3</span><span>T4</span><span>prégnénolone</span><span>DHEA</span></p></div>
       </li><li class="tube-bloc tube--questionnaires" style="--niveau:0.5;--i:2">
-        <span class="tube" aria-hidden="true"><span class="tube-liquide" data-effet="tubes-se-remplissent"></span><span class="tube-bouchon"></span></span>
+        <span class="tube" aria-hidden="true"><span class="tube-liquide" data-effet="tubes-se-remplissent"></span><span class="tube-bouchon"></span><span class="tube-bulle"></span><span class="tube-bulle"></span><span class="tube-bulle"></span></span>
         <div class="tube-texte"><h3>Questionnaires</h3><p class="puces"><span>alimentation</span><span>psychotraumatisme</span><span>dépression</span><span>neuroatypie</span></p></div>
       </li><li class="tube-bloc tube--microbiote" style="--niveau:0.6;--i:3">
-        <span class="tube" aria-hidden="true"><span class="tube-liquide" data-effet="tubes-se-remplissent"></span><span class="tube-bouchon"></span></span>
+        <span class="tube" aria-hidden="true"><span class="tube-liquide" data-effet="tubes-se-remplissent"></span><span class="tube-bouchon"></span><span class="tube-bulle"></span><span class="tube-bulle"></span><span class="tube-bulle"></span></span>
         <div class="tube-texte"><h3>Microbiote</h3><p class="puces"><span>perméabilité intestinale</span><span>intolérances</span><span>SIBO</span><span>acides gras à chaîne courte</span></p></div>
       </li><li class="tube-bloc tube--genomique" style="--niveau:0.4;--i:4">
-        <span class="tube" aria-hidden="true"><span class="tube-liquide" data-effet="tubes-se-remplissent"></span><span class="tube-bouchon"></span></span>
+        <span class="tube" aria-hidden="true"><span class="tube-liquide" data-effet="tubes-se-remplissent"></span><span class="tube-bouchon"></span><span class="tube-bulle"></span><span class="tube-bulle"></span><span class="tube-bulle"></span></span>
         <div class="tube-texte"><h3>Génomique</h3><p class="puces"><span>ApoE</span><span>MTHFR</span><span>DIO2</span><span>COMT</span></p></div>
       </li>
     </ul>
@@ -290,17 +302,20 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <h2 data-anime="lignes">95 €, et ce qui est remboursé</h2>
       <p data-anime>Depuis le 15 avril 2026. Avec un courrier de votre médecin traitant, la consultation entre dans le parcours de soins coordonnés.</p>
     </div>
-    <div class="piece" data-visuel>
-      <p class="piece-total" data-prix>95 €</p>
+    <div class="piece" data-visuel data-honoraires='[{"id":"parcours","titre":"Dans le parcours de soins coordonnés","condition":"avec un courrier de votre médecin traitant","total":95,"parts":[{"montant":35,"texte":"pris en charge par l&#39;Assurance Maladie, télétransmis par la carte Vitale"},{"montant":60,"texte":"acte complémentaire de nutrition, hors nomenclature : une facture vous est remise pour votre mutuelle"}],"court":"Avec courrier"},{"id":"hors","titre":"Hors parcours de soins","condition":"sans courrier","total":95,"parts":[{"montant":95,"texte":"remboursement possible par l&#39;Assurance Maladie et, selon votre contrat, par votre mutuelle"}],"court":"Sans courrier"},{"id":"anciens","titre":"Patients suivis avant le 15 avril 2026","condition":"tarif maintenu","total":85,"parts":[{"montant":85,"texte":"tarif maintenu pour les patients suivis avant le 15 avril 2026"}],"court":"Suivi avant avril"}]'>
+      <div class="piece-choix" role="group" aria-label="Choisir votre situation">
+        <button type="button" class="piece-onglet" data-cas="0" aria-pressed="true">Avec courrier</button><button type="button" class="piece-onglet" data-cas="1" aria-pressed="false">Sans courrier</button><button type="button" class="piece-onglet" data-cas="2" aria-pressed="false">Suivi avant avril</button>
+      </div>
+      <p class="piece-total" data-prix aria-live="polite"><span data-total>95 €</span></p>
+      <p class="piece-condition" data-condition>Dans le parcours de soins coordonnés, avec un courrier de votre médecin traitant</p>
       <div class="piece-barre" aria-hidden="true">
         <span class="piece-part piece-part--am" data-effet="honoraires-se-partagent" style="--part:0.3684210526315789"></span><span class="piece-part piece-part--comp" style="--part:0.631578947368421"></span>
       </div>
       <dl class="piece-legende">
-        <div class="piece-l piece-l--am"><dt data-prix>35 €</dt><dd>pris en charge par l&#39;Assurance Maladie, télétransmis par la carte Vitale</dd></div>
-        <div class="piece-l piece-l--comp"><dt data-prix>60 €</dt><dd>acte complémentaire de nutrition, hors nomenclature : une facture vous est remise pour votre mutuelle</dd></div>
+        <div class="piece-l piece-l--am"><dt data-prix data-part-m="0">35 €</dt><dd data-part-t="0">pris en charge par l&#39;Assurance Maladie, télétransmis par la carte Vitale</dd></div>
+        <div class="piece-l piece-l--comp"><dt data-prix data-part-m="1">60 €</dt><dd data-part-t="1">acte complémentaire de nutrition, hors nomenclature : une facture vous est remise pour votre mutuelle</dd></div>
       </dl>
       <ul class="hono-autres">
-        <li>Patients suivis avant le 15 avril 2026 : 85 €.</li>
         <li>Complémentaire santé solidaire : participation de 0 à 15 € selon les ressources.</li>
         <li>En cas de difficultés financières, dites-le : une solution adaptée est recherchée avec vous.</li>
       </ul>
@@ -363,7 +378,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <h3><a href="/ressources#podcast" data-libelle="Ressources">Neuroatypie : haut potentiel, TDAH, dys, autisme</a></h3>
       </li>
       <li class="ress-carte ress-film">
-        <div class="film-visuel" aria-hidden="true" data-boucle-css><span class="bobine"></span><span class="bobine"></span></div>
+        <div class="film-cadre"><figure class="media film-mini" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-film-640.webp" srcset="/assets/images/affiche-film-320.webp 320w, /assets/images/affiche-film-480.webp 480w, /assets/images/affiche-film-640.webp 640w" sizes="160px" alt="Le jeûne à la croisée des chemins" width="640" height="961" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
         <p class="etiquette">Le film · 2018</p>
         <h3><a href="/ressources#film" data-libelle="Ressources">Le jeûne à la croisée des chemins</a></h3>
         <p>En 2018, le réalisateur Fabien Moine l&#39;invite à participer à son documentaire sur le jeûne.</p>
@@ -405,8 +424,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/consultations" data-libelle="Consultations">Consultations</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/ressources" data-libelle="Ressources">Ressources</a></li><li><a href="/infos-pratiques" data-libelle="Infos pratiques">Infos pratiques</a></li></ul>
     </nav>
     <div>
-      <p><strong>Navigation</strong></p>
+      <p><strong>Rendez-vous</strong></p>
+      <p>Sur Doctolib, au cabinet ou en visio.</p>
       <ul>
+        <li><a href="https://www.doctolib.fr/nutritionniste/labastide-beauvoir/estelle-zuily?pid=practice-37828" target="_blank" rel="noopener">Doctolib<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
         <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
       </ul>
       <p class="pied-legal">Mentions légales : à compléter<br>Politique de confidentialité : à compléter</p>

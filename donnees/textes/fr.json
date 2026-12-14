@@ -22,7 +22,9 @@
     "pause": "Pause",
     "lecture": "Lecture",
     "introLigne": "Le corps · le mode de vie · l'environnement",
-    "rdvLigne": "Au cabinet ou en visio, sur Doctolib"
+    "rdvLigne": "Au cabinet ou en visio, sur Doctolib",
+    "rdvTitre": "Rendez-vous",
+    "rdvPied": "Sur Doctolib, au cabinet ou en visio."
   },
   "pages": {
     "accueil": {
@@ -113,7 +115,9 @@
       "automne": "Automne",
       "vers": "vers le",
       "entre": "entre",
-      "et": "et"
+      "et": "et",
+      "aller": "Aller à une étape",
+      "allerA": "Aller à l'étape :"
     },
     "bilans": {
       "sur": "La biologie fonctionnelle",
@@ -128,7 +132,8 @@
       "anciens": "Patients suivis avant le 15 avril 2026 : 85 €.",
       "acss": "Complémentaire santé solidaire : participation de 0 à 15 € selon les ressources.",
       "difficultes": "En cas de difficultés financières, dites-le : une solution adaptée est recherchée avec vous.",
-      "lien": "Tous les détails pratiques"
+      "lien": "Tous les détails pratiques",
+      "choix": "Choisir votre situation"
     },
     "docteure": {
       "sur": "La docteure",

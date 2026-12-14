@@ -1,10 +1,10 @@
-# CabLab · Dr Estelle Zuily · maquette v1
+# CabLab · Dr Estelle Zuily · maquette v2
 
 Maquette du futur site de CabLab, cabinet de médecine fonctionnelle et nutritionnelle du Dr Estelle Zuily à Labastide-Beauvoir (près de Toulouse). Site actuel : www.cablab.fr (Wix). Maquette : https://cablab-maquette.vercel.app
 
 ## Ce que contient la maquette
 
-- **Accueil** : trois cercles (le corps, le mode de vie, l'environnement), motifs de consultation, l'approche, **le moment « L'année qui vient »** (le suivi daté à partir du jour de la visite, sur des collines du Lauragais dessinées dont la saison change), les cinq familles de bilans, les honoraires, la docteure, les ressources et le film, la carte du cabinet.
+- **Accueil** : trois cercles (le corps, le mode de vie, l'environnement), motifs de consultation, l'approche, **le moment « L'année qui vient »** (le suivi daté à partir du jour de la visite, sur des collines du Lauragais dessinées dont la saison change, étapes cliquables, particules de saison), les cinq familles de bilans, les honoraires avec leur sélecteur (avec courrier, sans courrier, suivi avant avril), la docteure, les ressources et le film, la carte du cabinet.
 - **Consultations** : pour qui, le déroulé en cinq temps, les bilans de biologie fonctionnelle avec tous leurs marqueurs, le plan personnalisé, des questions pratiques.
 - **À propos** : l'arbre du logo, les diplômes de 1991 à 2025, la biologie, les formations, les travaux, le film.
 - **Ressources** : les deux articles (résumés), le podcast, le film.

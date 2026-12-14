@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/tenor-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Tenor Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Plus Jakarta Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Tenor repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Jakarta repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#ECF1EC">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -146,7 +146,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </article>
       <article class="lieu">
         <div class="visio" aria-hidden="true" data-visuel data-boucle-css>
-          <span class="visio-ecran"><span class="visio-point" data-effet="visio-signal"></span><span class="visio-point visio-point--2" data-effet="visio-signal"></span></span><span class="visio-pied"></span>
+          <svg class="visio-dessin" viewBox="0 0 320 220">
+            <rect class="v-ecran" x="40" y="18" width="240" height="150" rx="12"/>
+            <path class="v-socle" d="M14 178 H306 L292 196 H28Z"/>
+            <circle class="v-tete" cx="160" cy="70" r="22"/><path class="v-buste" d="M118 140 C122 112 140 100 160 100 S198 112 202 140Z"/>
+            <g class="v-onde" data-effet="visio-signal"><rect x="222" y="128" width="3" height="20" rx="1.5" style="--i:0"/><rect x="228" y="128" width="3" height="20" rx="1.5" style="--i:1"/><rect x="234" y="128" width="3" height="20" rx="1.5" style="--i:2"/><rect x="240" y="128" width="3" height="20" rx="1.5" style="--i:3"/><rect x="246" y="128" width="3" height="20" rx="1.5" style="--i:4"/><rect x="252" y="128" width="3" height="20" rx="1.5" style="--i:5"/><rect x="258" y="128" width="3" height="20" rx="1.5" style="--i:6"/><rect x="264" y="128" width="3" height="20" rx="1.5" style="--i:7"/><rect x="270" y="128" width="3" height="20" rx="1.5" style="--i:8"/></g>
+            <circle class="v-direct" cx="64" cy="40" r="5"/>
+          </svg>
         </div>
         <h3>En visio</h3>
         <p>Par Zoom, depuis chez vous : la même consultation, à distance.</p>
@@ -172,9 +178,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <div class="hono-barre" aria-hidden="true"><span class="hono-part hono-part--0" style="--part:1" data-effet="barres-honoraires"></span></div>
         <dl class="hono-parts"><div><dt data-prix>95 €</dt><dd>remboursement possible par l&#39;Assurance Maladie et, selon votre contrat, par votre mutuelle</dd></div></dl>
       </li><li class="hono-ligne">
-        <div class="hono-tete"><h3>Patients suivis avant le 15 avril 2026</h3></div>
+        <div class="hono-tete"><h3>Patients suivis avant le 15 avril 2026</h3><p>tarif maintenu</p></div>
         <p class="hono-total" data-prix>85 €</p>
-        <div class="hono-barre" aria-hidden="true"><span class="hono-part hono-part--2" style="--part:1" data-effet="barres-honoraires"></span></div>
+        <div class="hono-barre" aria-hidden="true"><span class="hono-part hono-part--0" style="--part:1" data-effet="barres-honoraires"></span></div>
+        <dl class="hono-parts"><div><dt data-prix>85 €</dt><dd>tarif maintenu pour les patients suivis avant le 15 avril 2026</dd></div></dl>
       </li>
     </ul>
     <p data-anime>Complémentaire santé solidaire (ACSS) : participation de 0 à 15 € selon vos ressources.</p>
@@ -224,8 +231,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/consultations" data-libelle="Consultations">Consultations</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/ressources" data-libelle="Ressources">Ressources</a></li><li><a href="/infos-pratiques" data-libelle="Infos pratiques" aria-current="page">Infos pratiques</a></li></ul>
     </nav>
     <div>
-      <p><strong>Navigation</strong></p>
+      <p><strong>Rendez-vous</strong></p>
+      <p>Sur Doctolib, au cabinet ou en visio.</p>
       <ul>
+        <li><a href="https://www.doctolib.fr/nutritionniste/labastide-beauvoir/estelle-zuily?pid=practice-37828" target="_blank" rel="noopener">Doctolib<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
         <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
       </ul>
       <p class="pied-legal">Mentions légales : à compléter<br>Politique de confidentialité : à compléter</p>

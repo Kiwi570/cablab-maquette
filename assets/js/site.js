@@ -1,7 +1,7 @@
 /* Effets propres à CabLab. Le socle gère l'ouverture, le voile, l'en-tête, le menu, les apparitions et la bibliothèque
    d'effets. Ici : l'intro (trois cercles), le moment « L'année qui vient », et les petites animations du métier.
    Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, boucle, etat, versObjet } from './socle/index.js?v=1';
+import { demarrer, boucle, etat, versObjet } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -100,8 +100,33 @@ function annee() {
     const a = t[i], b = t[Math.min(n, i + 1)];
     return [a[0] + (b[0] - a[0]) * r, a[1] + (b[1] - a[1]) * r];
   }
+  // Repères cliquables posés sur les stations du chemin (coordonnées du dessin → cadre collant).
+  const cadre = $('.annee-cadre', sec);
+  const reperes = $$('[data-repere]', sec);
+  function placerReperes() {
+    if (!geo || !geo.table || !reperes.length) return;
+    const ctm = geo.svg.getScreenCTM();
+    if (!ctm) return;
+    const rc = cadre.getBoundingClientRect();
+    temps.forEach((tj, i) => {
+      const [x, y] = point(tj / 365, geo);
+      const pt = new DOMPoint(x, y).matrixTransform(ctm);
+      const b = reperes[i];
+      if (b) {
+        const demi = b.offsetWidth / 2 + 6;
+        const x = Math.min(rc.width - demi, Math.max(demi, pt.x - rc.left));
+        b.style.left = `${x.toFixed(1)}px`; b.style.top = `${(pt.y - rc.top).toFixed(1)}px`;
+      }
+    });
+  }
+  let st = null;
+  reperes.forEach((b, i) => b.addEventListener('click', () => {
+    if (!st) return;
+    const p = Math.min(1, i * pas + 0.3 * pas);
+    window.scrollTo({ top: st.start + p * (st.end - st.start), behavior: 'smooth' });
+  }));
   const nSem = $('[data-semaine]', sec), nMois = $('[data-mois]', sec);
-  let actif = -1, semaine = -1;
+  let actif = -1, semaine = -1, saison = -1;
   function rendre(p) {
     if (!geo || !geo.table) return;
     const jr = jourFin(p);
@@ -117,19 +142,24 @@ function annee() {
       actif = k;
       fiches.forEach((el, i) => el.classList.toggle('actif', i === k));
       geo.points?.forEach((c, i) => c.classList.toggle('atteinte', i <= k));
+      reperes.forEach((b, i) => { b.classList.toggle('atteint', i <= k); b.classList.toggle('actuel', i === k); b.setAttribute('aria-current', i === k ? 'step' : 'false'); });
     }
+    const sz = saisonDe(jourAn(date));
+    if (sz !== saison) { saison = sz; sec.dataset.saison = String(sz); }
     const s = Math.round(jr / 7);
     if (s !== semaine) { semaine = s; nSem.textContent = String(s); nMois.textContent = fmtMois.format(date); if (nSaison) nSaison.textContent = NOMS_SAISONS[saisonDe(jourAn(date))]; }
   }
   mesurer();
   const etat = { p: 0 };
   rendre(0);
-  gsap.to(etat, {
+  placerReperes();
+  const tw = gsap.to(etat, {
     p: 1, ease: 'none',
     scrollTrigger: { trigger: sec, start: 'top top', end: 'bottom bottom', scrub: 0.6, invalidateOnRefresh: true,
-      onRefresh: () => { const avant = geo; geo = null; geos.forEach((g) => { if (g !== avant) g.table = g.table; }); mesurer(); actif = -1; rendre(etat.p); } },
+      onRefresh: (self) => { st = self; geo = null; mesurer(); actif = -1; rendre(etat.p); placerReperes(); } },
     onUpdate: () => rendre(etat.p),
   });
+  st = tw.scrollTrigger;
   // Changement de géométrie (rotation, fenêtre) : nouvelle table au prochain rafraîchissement.
   matchMedia('(max-aspect-ratio: 5/4)').addEventListener('change', () => { geos.forEach((g) => { g.table = null; }); });
 }
@@ -139,9 +169,20 @@ function cerclesRespirent() {
   const wrap = $('.cercles');
   if (!wrap || !gsap) return;
   const cs = $$('.cercle', wrap);
+  // Avec une souris, chaque cercle suit un peu le pointeur, à sa profondeur ; il revient au repos sans dériver.
+  const prof = [[-18, -12], [14, -16], [-8, 20]];
+  const cible = { x: 0, y: 0 }, pos = { x: 0, y: 0 };
+  if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    const zone = wrap.closest('section');
+    zone.addEventListener('pointermove', (e) => { const r = zone.getBoundingClientRect(); cible.x = ((e.clientX - r.left) / r.width - 0.5) * 2; cible.y = ((e.clientY - r.top) / r.height - 0.5) * 2; });
+    zone.addEventListener('pointerleave', () => { cible.x = 0; cible.y = 0; });
+  }
   // Boucle discrète du premier écran : chaque cercle respire, décalé ; arrêtée hors écran par boucle().
   boucle(wrap, (dt, t) => {
-    cs.forEach((c, i) => { const s = 1 + 0.06 * Math.sin(t * 1.1 + i * 2.1); const y = 12 * Math.sin(t * 0.8 + i * 1.7); c.style.transform = `translate3d(0, ${y.toFixed(2)}px, 0) scale(${s.toFixed(4)})`; });
+    const k = 1 - Math.pow(0.001, Math.min(dt, 0.1));
+    pos.x += (cible.x - pos.x) * k; pos.y += (cible.y - pos.y) * k;
+    if (Math.abs(pos.x) < 0.0005) pos.x = 0; if (Math.abs(pos.y) < 0.0005) pos.y = 0;
+    cs.forEach((c, i) => { const s = 1 + 0.06 * Math.sin(t * 1.1 + i * 2.1); const x = pos.x * prof[i][0]; const y = 12 * Math.sin(t * 0.8 + i * 1.7) + pos.y * prof[i][1]; c.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) scale(${s.toFixed(4)})`; });
   });
 }
 
@@ -164,6 +205,30 @@ function tubes() {
     const n = parseFloat(getComputedStyle(liq.closest('.tube-bloc')).getPropertyValue('--niveau')) || 0.6;
     gsap.fromTo(liq, { scaleY: 0.04 }, { scaleY: n, ease: 'none', scrollTrigger: { trigger: liste, start: `top ${88 - i * 3}%`, end: 'center 50%', scrub: 0.6 } });
   });
+}
+
+function choixHonoraires() {
+  const p = $('[data-honoraires]');
+  if (!p) return;
+  const cas = JSON.parse(p.dataset.honoraires);
+  const total = $('[data-total]', p), cond = $('[data-condition]', p);
+  const parts = $$('.piece-part', p), leg = $$('.piece-l', p);
+  const ong = $$('.piece-onglet', p);
+  const euros = (n) => `${n}\u00a0€`;
+  const montre = (i) => {
+    const h = cas[i];
+    ong.forEach((b, j) => b.setAttribute('aria-pressed', j === i ? 'true' : 'false'));
+    const de = { v: parseInt(total.textContent, 10) || h.total };
+    if (gsap) gsap.to(de, { v: h.total, duration: 0.6, ease: 'power2.out', onUpdate: () => { total.textContent = euros(Math.round(de.v)); } });
+    else total.textContent = euros(h.total);
+    cond.textContent = h.condition ? `${h.titre}, ${h.condition}` : h.titre;
+    parts.forEach((x, j) => { const q = h.parts[j]; x.style.setProperty('--part', q ? q.montant / h.total : 0); x.toggleAttribute('data-vide', !q); });
+    leg.forEach((l, j) => { const q = h.parts[j]; l.hidden = !q; if (q) { $('[data-part-m]', l).textContent = euros(q.montant); $('[data-part-t]', l).textContent = q.texte; } });
+    p.querySelector('.piece-legende').style.setProperty('--c2', h.parts.length > 1 ? '60fr' : '0fr');
+    p.querySelector('.piece-legende').style.setProperty('--c1', h.parts.length > 1 ? '35fr' : '1fr');
+    if (ST()) requestAnimationFrame(() => ST().refresh());
+  };
+  ong.forEach((b, i) => b.addEventListener('click', () => montre(i)));
 }
 
 function piece() {
@@ -192,7 +257,11 @@ function deroule() {
   const l = $('.etapes-ligne');
   if (!l) return;
   const vertical = () => matchMedia('(max-width: 900px)').matches;
-  gsap.fromTo(l, { scaleX: vertical() ? 1 : 0, scaleY: vertical() ? 0 : 1 }, { scaleX: 1, scaleY: 1, ease: 'none', scrollTrigger: { trigger: '.etapes-cadre', start: 'top 80%', end: 'bottom 60%', scrub: 0.5, invalidateOnRefresh: true } });
+  const etapes = $$('.etape');
+  const n = etapes.length;
+  gsap.fromTo(l, { scaleX: vertical() ? 1 : 0, scaleY: vertical() ? 0 : 1 }, { scaleX: 1, scaleY: 1, ease: 'none',
+    scrollTrigger: { trigger: '.etapes-cadre', start: 'top 80%', end: 'bottom 60%', scrub: 0.5, invalidateOnRefresh: true,
+      onUpdate: (self) => etapes.forEach((li, i) => li.classList.toggle('atteinte', self.progress >= i / Math.max(1, n - 1) - 0.04)) } });
 }
 function marqueurs() {
   $$('.marqueurs').forEach((m) => gsap.fromTo(m.children, { y: -22 }, { y: 0, stagger: 0.06, ease: 'none', scrollTrigger: { trigger: m.closest('.famille'), start: 'top 92%', end: 'top 62%', scrub: 0.5 } }));
@@ -226,6 +295,7 @@ demarrer({
     ondes();
     tubes();
     piece();
+    choixHonoraires();
     frise();
     carte();
     deroule();
